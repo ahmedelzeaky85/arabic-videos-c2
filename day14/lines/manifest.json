@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ar-c2-day14-s01",
+   "en": "لَقَدْ صَارَ الإِنْسَانُ يَرَى نَفْسَهُ كَمَا تَصِفُهَا الكَامِيرَا، لَا كَمَا يَشْعُرُ بِهَا، وَهَذَا اِنْقِلَابٌ فِي مَعْنَى الذَّاتِ.",
+   "ar": "Man has come to see himself as the camera describes him rather than as he feels himself to be, and that is a revolution in the meaning of the self. (لقد + past; كما تصفها; كما يشعر بها; انقلابٌ في معنى)",
+   "bytes": 71085
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ar-c2-day14-s02",
+   "en": "أَلَا يَلْحَظُ أَحَدٌ أَنَّ الصُّورَةَ الَّتِي نُصْلِحُهَا قَبْلَ النَّشْرِ تُصْلِحُ شَيْئًا فِي الشَّاشَةِ وَتُفْسِدُ شَيْئًا فِي النَّفْسِ؟",
+   "ar": "Does no one notice that the image we fix before posting fixes something on the screen and spoils something in the self? (ألا يلحظُ; التي نُصلحها; تُصلح شيئًا ... وتُفسد شيئًا)",
+   "bytes": 68205
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ar-c2-day14-s03",
+   "en": "إِنَّمَا يَخَافُ النَّاسُ الشَّيْخُوخَةَ حِينَ يَكُونُ الجَسَدُ هُوَ رَأْسُ مَالِهِمْ، فَمَنْ كَانَ رَأْسُ مَالِهِ عَقْلَهُ لَمْ يَخَفْ تَجَاعِيدَ وَجْهِهِ.",
+   "ar": "People fear old age when the body is their capital: whoever's capital is his mind does not fear the wrinkles of his face. (إنّما; حين يكون; رأسُ مالهم; من كان رأسمالُه عقلَه; لم يخفْ)",
+   "bytes": 77805
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ar-c2-day14-s04",
+   "en": "رُبَّ وَجْهٍ لَا يُشْبِهُ مَا فِي الأَغْلَافِ، وَفِيهِ مِنَ الحَيَاةِ أَكْثَرُ مِمَّا فِي أَلْفِ صُورَةٍ مُرَتَّبَةٍ.",
+   "ar": "Many a face resembles nothing on the covers and holds more life than a thousand arranged photographs. (رُبَّ; ما في الأغلاف; فيه من الحياة أكثرُ مما; مُرتَّبةٍ, passive participle)",
+   "bytes": 59565
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ar-c2-day14-s05",
+   "en": "بَيْدَ أَنَّ الحُكْمَ عَلَى النَّاسِ بِصُورِهِمْ لَيْسَ جَدِيدًا، وَالجَدِيدُ أَنَّ الصُّورَةَ صَارَتْ بِيَدِ صَاحِبِهَا، فَهُوَ يَصْنَعُ الحُكْمَ عَلَيْهِ بِنَفْسِهِ.",
+   "ar": "Yet judging people by their image is not new; what is new is that the image is now in its owner's own hand, so he manufactures the judgement on himself. (بيد أنّ; ليس جديدًا; الجديدُ أنّ; صارت بيدِ صاحبها; الحكمَ على)",
+   "bytes": 88365
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ar-c2-day14-s06",
+   "en": "لَا سِيَّمَا أَنَّ الجَسَدَ الَّذِي يُعْرَضُ لَا يَتَعَرَّضُ لِلنَّقْدِ وَحْدَهُ، بَلْ يَتَعَرَّضُ لِلتَّقْدِيسِ، وَكِلَاهُمَا يُفْسِدُ عَلَاقَةَ صَاحِبِهِ بِنَفْسِهِ.",
+   "ar": "Especially since the body that is displayed is exposed not only to criticism but to worship, and both spoil its owner's relation with himself. (لا سيّما أنّ; الذي يُعرض passive; لا ... وحده بل; كلاهما يُفسد)",
+   "bytes": 77805
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ar-c2-day14-s07",
+   "en": "كَأَنَّ المِرْآةَ صَارَتْ تُرِي النَّاسَ مَا لَيْسَ فِيهِمْ، ثُمَّ يَصْدُقُونَ مَا رَأَوْا حَتَّى يَنْسَوْا مَا كَانُوا يَشْعُرُونَ بِهِ قَبْلَ أَنْ يَنْظُرُوا.",
+   "ar": "It is as if the mirror had begun showing people what is not in them, and they believe what they saw until they forget what they used to feel before they looked. (كأنّ; ما ليس فيهم; ما رأوا; حتى + subjunctive; ما كانوا يشعرون به)",
+   "bytes": 72621
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ar-c2-day14-s08",
+   "en": "وَمَا أَصْعَبَ أَنْ تُقْنِعَ شَابًّا أَنَّ قِيمَتَهُ لَيْسَتْ فِي عَدَدٍ يَرَاهُ تَحْتَ صُورَتِهِ، وَالعَدَدُ لَا يَعْرِفُ مَنْ هُوَ وَلَا مَاذَا يَصْنَعُ.",
+   "ar": "How hard it is to convince a young person that his worth is not in a number he sees under his picture, a number that knows neither who he is nor what he does. (ما أصعبَ; أنْ تُقنعَ; شابًّا; ليس في عددٍ يراه; لا يعرف من هو)",
+   "bytes": 77805
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ar-c2-day14-s09",
+   "en": "إِنَّ الصُّورَةَ لَا تَكْذِبُ فِي نَفْسِهَا، وَإِنَّمَا يَكْذِبُ الاِخْتِيَارُ، فَمَا نُظْهِرُهُ هُوَ بَعْضُنَا، وَمَا نُخْفِيهِ هُوَ البَاقِي، وَالحُكْمُ يَقَعُ عَلَى الكُلِّ.",
+   "ar": "The image does not lie in itself; the choosing lies: what we show is part of us and what we hide is the rest, yet the judgement falls on the whole. (إنّ; لا تكذب ... وإنّما يكذب الاختيارُ; ما نُظهره; ما نُخفيه; يقع على الكلِّ)",
+   "bytes": 85485
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ar-c2-day14-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الجَسَدَ أَقْصَرُ عُمْرًا مِنَ الأَثَرِ، فَمَنْ عَمِلَ لِجَسَدِهِ وَحْدَهُ اِنْتَهَى عِنْدَ نِهَايَتِهِ، وَمَنْ عَمِلَ لِأَثَرِهِ بَقِيَ بَعْدَهَا.",
+   "ar": "The truth is that the body lives less long than the trace, so whoever works only for his body ends where it ends, and whoever works for his trace remains after it. (الحقيقة أنّ; أقصرُ عمرًا, elative with تمييز; من عمل لِجسده وحده; انتهى عند نهايته)",
+   "bytes": 90285
+  }
+ ]
+}
