@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 12,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ar-c2-day12-s01",
+   "en": "لَا يُوجَدُ فِكْرٌ بِلَا لُغَةٍ تَحْمِلُهُ، كَمَا لَا تُوجَدُ لُغَةٌ بِلَا فِكْرٍ يُحَرِّكُهَا، وَكُلُّ مَنْ فَكَّرَ جَيِّدًا كَتَبَ جَيِّدًا.",
+   "ar": "There is no thought without a language to carry it, just as there is no language without a thought to move it; whoever thinks well writes well. (لا يوجد ... كما لا توجد; تحمله / يحرّكها; كلُّ من فكّر)",
+   "bytes": 87981
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ar-c2-day12-s02",
+   "en": "إِنَّ اللُّغَةَ لَيْسَتْ وِعَاءً نَصُبُّ فِيهِ مَا نُرِيدُ، وَإِنَّمَا قَالَبٌ يُشَكِّلُ مَا نَسْتَطِيعُ أَنْ نُرِيدَهُ أَصْلًا.",
+   "ar": "Language is not a vessel into which we pour what we want but a mould that shapes what we are able to want at all. (إنّ; ليست وعاءً; وإنّما قالبٌ; ما نستطيع أنْ نريده)",
+   "bytes": 66285
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ar-c2-day12-s03",
+   "en": "أَلَمْ تَلْحَظْ أَنَّكَ تَعْرِفُ فِكْرَةً بِدِقَّةٍ أَكْبَرَ حِينَ تَجِدُ لَهَا اسْمًا، وَأَنَّ مَا لَا اسْمَ لَهُ يَبْقَى ضَبَابًا فِي الذِّهْنِ؟",
+   "ar": "Have you not noticed that you know an idea more precisely once you find a name for it, and that what has no name stays a fog in the mind? (ألم تلحظْ; تعرف فكرةً بدقّةٍ أكبرَ; ما لا اسمَ له; يبقى ضبابًا)",
+   "bytes": 72045
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ar-c2-day12-s04",
+   "en": "إِنَّمَا يَكْذِبُ الإِنْسَانُ بِاللُّغَةِ حِينَ يَكْذِبُ بِنَفْسِهِ، فَالكَلِمَةُ لَا تَخْتَارُ صَاحِبَهَا، وَإِنَّمَا يَخْتَارُهَا لِيُخْفِيَ مَا لَا يَشَاءُ قَوْلَهُ.",
+   "ar": "A person lies with language when he lies to himself: the word does not choose its owner, he chooses it to hide what he does not wish to say. (إنّما; حين يكذب; لا تختار صاحبَها; وإنّما يختارها; لِيُخفيَ, purpose)",
+   "bytes": 86829
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ar-c2-day12-s05",
+   "en": "رُبَّ كَلِمَةٍ وَاحِدَةٍ أَغْلَقَتْ بَابًا عِشْرِينَ سَنَةً، وَرُبَّ صَمْتٍ فَتَحَ بَابًا لَمْ يَكُنْ يُفْتَحُ بِكَلَامٍ.",
+   "ar": "Many a single word has closed a door for twenty years, and many a silence has opened a door that no speech would have opened. (رُبَّ twice; لم يكن يُفتحُ, passive)",
+   "bytes": 70509
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ar-c2-day12-s06",
+   "en": "بَيْدَ أَنَّ اللُّغَةَ العَرَبِيَّةَ، فِي دَقَائِقِهَا، تَحْمِلُ نَظَرًا إِلَى العَالَمِ لَا يَحْمِلُهُ المُصْطَلَحُ الجَافُّ، وَمَنْ تَرَكَهَا فَقَدَ مَا لَا يُتَرْجَمُ.",
+   "ar": "Yet Arabic, in its finer distinctions, carries a view of the world that dry terminology does not, and whoever abandons it loses what cannot be translated. (بيد أنّ; في دقائقها, parenthetical; نظرًا; لا يحمله المصطلحُ; ما لا يُترجمُ, passive)",
+   "bytes": 80685
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ar-c2-day12-s07",
+   "en": "لَا سِيَّمَا أَنَّ الَّذِي لَا يَعْرِفُ لُغَتَهُ إِلَّا بِقَدْرِ مَا يَقْضِي بِهِ حَوَائِجَهُ لَا يَسْتَطِيعُ أَنْ يَعْرِفَ نَفْسَهُ إِلَّا بِقَدْرِ تِلْكَ الحَوَائِجِ.",
+   "ar": "Especially since whoever knows his language only well enough to meet his needs can know himself only to the extent of those needs. (لا سيّما أنّ; ما يقضي به; لا يستطيع أنْ يعرفَ; بقدرِ)",
+   "bytes": 80109
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ar-c2-day12-s08",
+   "en": "كَأَنَّ التَّفْكِيرَ حَدِيثٌ دَاخِلِيٌّ نُجْرِيهِ بِلُغَةٍ نَعْرِفُهَا، فَمَنْ ضَاقَتْ لُغَتُهُ ضَاقَ حَدِيثُهُ مَعَ نَفْسِهِ.",
+   "ar": "It is as if thinking were an inward conversation held in a language we know, so whoever's language is narrow holds a narrow conversation with himself. (كأنّ; حديثٌ داخليٌّ نجريه; فمن ضاقتْ لغتُه ضاقَ حديثُه)",
+   "bytes": 65901
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ar-c2-day12-s09",
+   "en": "وَمَا أَخْطَرَ أَنْ تُصْبِحَ اللُّغَةُ زِينَةً تُعْرَضُ لَا أَدَاةً تُعْمَلُ بِهَا، فَحِينَئِذٍ تَصِيرُ الأَلْفَاظُ كَثِيرَةً وَالمَعَانِي قَلِيلَةً.",
+   "ar": "How dangerous it is when language becomes an ornament displayed rather than a tool worked with: then words grow many and meanings few. (ما أخطرَ, exclamatory; أنْ تصبحَ; زينةً ... أداةً; فحينئذٍ)",
+   "bytes": 92589
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ar-c2-day12-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ أُمَّةً تَقْرَأُ وَلَا تَكْتُبُ تَبْقَى مُسْتَهْلِكَةً لِلْفِكْرِ، وَأُمَّةً تَكْتُبُ وَلَا تَقْرَأُ تَبْقَى تَتَكَلَّمُ مَعَ نَفْسِهَا.",
+   "ar": "The truth is that a nation that reads and does not write stays a consumer of thought, and a nation that writes and does not read stays talking to itself. (الحقيقة أنّ; تقرأ ولا تكتب; مستهلكةً للفكرِ; تتكلّم مع نفسها)",
+   "bytes": 77421
+  }
+ ]
+}
