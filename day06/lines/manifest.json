@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 6,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ar-c2-day06-s01",
+   "en": "لَا تَزُولُ الخُرَافَةُ بِالتَّكْذِيبِ، وَإِنَّمَا تَزُولُ بِالتَّفْسِيرِ، فَمَنْ قَالَ لِلنَّاسِ إِنَّ مَا يُصَدِّقُونَهُ بَاطِلٌ وَلَمْ يُبَيِّنْ لِمَاذَا يُصَدِّقُونَهُ لَمْ يَصْنَعْ شَيْئًا.",
+   "ar": "Superstition is not undone by denial but by explanation: whoever tells people that what they believe is false without showing why they believe it has done nothing. (لا ... وإنّما; فمن قال ... ولم يبيّنْ; لماذا يصدّقونه)",
+   "bytes": 106029
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ar-c2-day06-s02",
+   "en": "رُبَّ خُرَافَةٍ لَمْ تَكُنْ يَوْمًا كَذِبًا، بَلْ كَانَتْ تَفْسِيرًا خَاطِئًا لِحَقِيقَةٍ لَمْ يَكُنْ لِلْعِلْمِ يَوْمَهَا اسْمٌ لَهَا.",
+   "ar": "Many a superstition was not once a lie but a mistaken explanation of a fact that science had no name for in its day. (رُبَّ; لم تكنْ يومًا كذبًا; تفسيرًا خاطئًا; لم يكن للعلم يومَها اسمٌ لها)",
+   "bytes": 70125
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ar-c2-day06-s03",
+   "en": "أَلَمْ يَلْحَظْ أَحَدٌ أَنَّ النَّاسَ يَلْجَؤُونَ إِلَى الخُرَافَةِ حِينَ تَعْجِزُ الأَسْبَابُ الظَّاهِرَةُ، لَا حِينَ يَجْهَلُونَ الأَسْبَابَ وَحْدَهُمْ؟",
+   "ar": "Has no one noticed that people take refuge in superstition when visible causes fail, not merely when they are ignorant of causes? (ألم يلحظْ, the interrogative of reproach; حين تعجز; لا حين يجهلون ... وحدَهم)",
+   "bytes": 70701
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ar-c2-day06-s04",
+   "en": "إِنَّمَا يَضْعُفُ العَقْلُ حِينَ يَطْلُبُ يَقِينًا فِي مَوْضِعٍ لَا يُعْطِيهِ، فَيَأْخُذُهُ مِنْ أَوَّلِ مَنْ يُقَدِّمُهُ لَهُ بِثَمَنٍ زَهِيدٍ.",
+   "ar": "The mind weakens when it demands certainty where none is on offer, and so takes it from the first who offers it at a paltry price. (إنّما; حين يطلب; موضعٍ لا يعطيه; فيأخذه; من أول من يقدّمه)",
+   "bytes": 87789
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ar-c2-day06-s05",
+   "en": "لَا سِيَّمَا أَنَّ الخُرَافَةَ تُرِيحُ صَاحِبَهَا، وَالعِلْمُ يُتْعِبُهُ، وَالنَّاسُ يَخْتَارُونَ مَا يُرِيحُ وَيُسَمُّونَهُ حَقِيقَةً.",
+   "ar": "Especially since superstition comforts its owner while knowledge tires him, and people choose what comforts them and call it truth. (لا سيّما أنّ; تُريح / يُتعب; ما يُريح; يسمّونه)",
+   "bytes": 76269
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ar-c2-day06-s06",
+   "en": "بَيْدَ أَنَّ العِلْمَ لَمْ يَعِدْ يَوْمًا بِأَنَّهُ سَيُجِيبُ عَنْ كُلِّ سُؤَالٍ، وَإِنَّمَا وَعَدَ بِأَنَّهُ لَنْ يَقْبَلَ جَوَابًا بِلَا دَلِيلٍ.",
+   "ar": "Yet science never promised to answer every question; it promised never to accept an answer without proof. (بيد أنّ; لم يعدْ يومًا; بأنّه; لن يقبلَ; جوابًا بلا دليلٍ)",
+   "bytes": 75309
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ar-c2-day06-s07",
+   "en": "مَنْ ظَنَّ أَنَّ الخُرَافَةَ مِنْ خَصَائِصِ القُرُونِ الغَابِرَةِ فَلْيَنْظُرْ إِلَى مَا يُقَالُ اليَوْمَ فِي المَجَالِسِ المُرْتَقِيَةِ، لَا فِي القُرَى فَقَطْ.",
+   "ar": "Whoever thinks superstition belongs to the dark ages should look at what is said today in the most advanced gatherings, not only in villages. (من ظنّ أنّ; فَلْينظرْ, lām al-amr; ما يُقال, passive; لا ... فقط)",
+   "bytes": 83181
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ar-c2-day06-s08",
+   "en": "كَأَنَّ الإِنْسَانَ لَا يَحْتَمِلُ أَنْ يَكُونَ العَالَمُ أَكْبَرَ مِنْ فَهْمِهِ، فَيُصَغِّرُهُ بِحِكَايَةٍ يَحْفَظُهَا عَنْ أَبِيهِ أَحْسَنَ مِنْ أَنْ يَحْمِلَ جَهْلَهُ بِكَرَامَةٍ.",
+   "ar": "It is as if a person cannot bear that the world is larger than his understanding, so he shrinks it with a story he learned from his father rather than carry his ignorance with dignity. (كأنّ; أنْ يكونَ; فيصغّره; أَحسَنَ من أنْ يحملَ; جهلَه)",
+   "bytes": 90669
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ar-c2-day06-s09",
+   "en": "وَمَا أَشَدَّ أَنْ تُقَاتِلَ خُرَافَةً قَدْ صَارَتْ عُرْفًا، فَإِنَّ العُرْفَ لَا يُدَافِعُ عَنْ نَفْسِهِ بِالحُجَّةِ، وَإِنَّمَا بِالغَضَبِ.",
+   "ar": "How hard it is to fight a superstition that has become custom, for custom defends itself not with argument but with anger. (ما أشدّ, exclamatory; أنْ تقاتلَ; قد صارت; فإنّ; لا يدافع ... وإنّما)",
+   "bytes": 69165
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ar-c2-day06-s10",
+   "en": "وَالحَقِيقَةُ، وَإِنْ كَانَتْ مُرَّةً، أَنَّ كُلَّ عَقْلٍ فِيهِ بَقِيَّةٌ مِنْ خُرَافَةٍ يَحْمِيهَا عَنْ نَفْسِهِ، وَأَشْجَعُ النَّاسِ مَنْ يَسْأَلُ: أَيُّ خُرَافَةٍ فِيَّ؟",
+   "ar": "The truth, bitter as it is, is that every mind holds a remnant of superstition it protects from itself, and the bravest person is the one who asks: which superstition is mine? (وإنْ كانت, concessive; كلُّ عقلٍ فيه; أشجعُ الناسِ من يسأل; أيُّ خرافةٍ فيَّ)",
+   "bytes": 86829
+  }
+ ]
+}
