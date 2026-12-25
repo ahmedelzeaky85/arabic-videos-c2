@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 10,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day10-line001.mp3",
+   "sentence_id": "ar-c2-day10-s01",
+   "en": "لَا يُمْنَحُ المَعْنَى لِلْحَيَاةِ بِأَنْ نَنْسَى المَوْتَ، وَإِنَّمَا بِأَنْ نَجْعَلَهُ مُتَذَكَّرًا بِقَدْرٍ يَجْعَلُ اليَوْمَ ثَقِيلًا فِي المِيزَانِ.",
+   "ar": "Meaning is not given to life by forgetting death but by keeping it in mind to the degree that makes the day weigh heavy in the balance. (لا يُمنح passive; بأنْ ننسى / بأنْ نجعله; مُتذكَّرًا; ثقيلًا)",
+   "bytes": 84141
+  },
+  {
+   "line": 2,
+   "file": "day10-line002.mp3",
+   "sentence_id": "ar-c2-day10-s02",
+   "en": "إِنَّ الَّذِي يَعِيشُ كَأَنَّهُ لَا يَمُوتُ لَا يُلْزِمُهُ شَيْءٌ أَنْ يُتْقِنَ عَمَلَهُ، وَهَذَا هُوَ الفَرْقُ بَيْنَ مَنْ يَبْنِي وَمَنْ يَمْلَأُ الوَقْتَ.",
+   "ar": "Whoever lives as though he will not die is bound by nothing to do his work well, and that is the difference between one who builds and one who fills time. (إنّ الذي; كأنّه; لا يُلزمه شيءٌ; أنْ يُتقنَ; الفرقُ بين من يبني ومن يملأ)",
+   "bytes": 77229
+  },
+  {
+   "line": 3,
+   "file": "day10-line003.mp3",
+   "sentence_id": "ar-c2-day10-s03",
+   "en": "أَلَمْ تَرَ أَنَّ النَّاسَ يَذْكُرُونَ مَنْ مَاتَ بِمَا فَعَلَ لِغَيْرِهِ، لَا بِمَا جَمَعَ لِنَفْسِهِ، وَهَذَا حُكْمٌ لَا يَخْطَأُ كَثِيرًا؟",
+   "ar": "Do you not see that people remember the dead for what they did for others, not for what they gathered for themselves, and that this judgement is rarely wrong? (ألم ترَ; من مات; بما فعل / بما جمع; حكمٌ لا يخطئ)",
+   "bytes": 74541
+  },
+  {
+   "line": 4,
+   "file": "day10-line004.mp3",
+   "sentence_id": "ar-c2-day10-s04",
+   "en": "إِنَّمَا يَخَافُ الإِنْسَانُ المَوْتَ لِأَنَّهُ يَخَافُ أَنْ يَكُونَ قَدْ عَاشَ بِلَا سَبَبٍ، فَالخَوْفُ مِنَ الفَنَاءِ خَوْفٌ مِنْ حُكْمٍ سَيُصْدَرُ عَلَيْهِ.",
+   "ar": "A person fears death because he fears he may have lived without a reason: the fear of passing is the fear of a verdict about to be issued on him. (إنّما; لأنّه; أنْ يكونَ قد عاشَ; حكمٍ سيُصدر passive)",
+   "bytes": 86061
+  },
+  {
+   "line": 5,
+   "file": "day10-line005.mp3",
+   "sentence_id": "ar-c2-day10-s05",
+   "en": "رُبَّ شَابٍّ مَاتَ فَبَقِيَ فِي النَّاسِ أَكْثَرَ مِمَّا بَقِيَ مَنْ عَاشَ تِسْعِينَ عَامًا وَلَمْ يَصْنَعْ شَيْئًا يُذْكَرُ.",
+   "ar": "Many a young man has died and remained among people longer than one who lived ninety years and made nothing worth mentioning. (رُبَّ; فبقيَ; أكثر مما; ما يُذكر passive)",
+   "bytes": 63789
+  },
+  {
+   "line": 6,
+   "file": "day10-line006.mp3",
+   "sentence_id": "ar-c2-day10-s06",
+   "en": "بَيْدَ أَنَّ تَذَكُّرَ المَوْتِ لَا يَجُوزُ أَنْ يَصِيرَ عُذْرًا لِلتَّقَاعُدِ، فَمَنْ تَوَقَّفَ عَنِ العَمَلِ اِنْتِظَارًا لِلنِّهَايَةِ لَمْ يَفْهَمْ لِمَاذَا بُدِئَ.",
+   "ar": "Yet remembering death must not become an excuse for retirement: whoever stops working to wait for the end has not understood why he began. (بيد أنّ; لا يجوز أنْ يصيرَ; عذرًا; فمن توقّفَ; انتظارًا, maf'ul li-ajlihi; لم يفهمْ لماذا بُدئَ, passive)",
+   "bytes": 93741
+  },
+  {
+   "line": 7,
+   "file": "day10-line007.mp3",
+   "sentence_id": "ar-c2-day10-s07",
+   "en": "لَا سِيَّمَا أَنَّ الحَيَاةَ لَا تُقَاسُ بِطُولِهَا، وَإِنَّمَا بِكَثَافَتِهَا، وَسَنَةٌ وَاحِدَةٌ فِي مَعْنًى قَدْ تَزِنُ أَكْثَرَ مِنْ خَمْسِينَ فِي فَرَاغٍ.",
+   "ar": "Especially since life is measured not by its length but by its density, and a single year with meaning may weigh more than fifty in emptiness. (لا سيّما أنّ; لا تُقاس بـ; وإنّما; قد تزنُ; أكثرَ من)",
+   "bytes": 92205
+  },
+  {
+   "line": 8,
+   "file": "day10-line008.mp3",
+   "sentence_id": "ar-c2-day10-s08",
+   "en": "كَأَنَّ المَوْتَ لَيْسَ حَدَثًا يَأْتِي فِي آخِرِ الحَيَاةِ، وَإِنَّمَا مِقْيَاسٌ نَقِيسُ بِهِ كُلَّ يَوْمٍ وَنَحْنُ لَا نَشْعُرُ.",
+   "ar": "It is as if death were not an event that comes at the end of life but a measure we apply every day without noticing. (كأنّ; ليس حدثًا; وإنّما مقياسٌ; نَقيسُ به; ونحن لا نشعر hāl)",
+   "bytes": 72621
+  },
+  {
+   "line": 9,
+   "file": "day10-line009.mp3",
+   "sentence_id": "ar-c2-day10-s09",
+   "en": "وَمَنْ قَالَ إِنَّ الحَدِيثَ عَنِ المَوْتِ يُفْسِدُ الحَيَاةَ فَلْيَنْظُرْ إِلَى مَنْ عَاشَ كَأَنَّهُ خَالِدٌ، كَيْفَ أَضَاعَ مَا لَا يَعُودُ.",
+   "ar": "Whoever says that speaking of death spoils life should look at the one who lived as though he were immortal, and how he wasted what does not come back. (ومن قال إنّ; فَلْينظرْ; كأنّه خالدٌ; ما لا يعودُ)",
+   "bytes": 75309
+  },
+  {
+   "line": 10,
+   "file": "day10-line010.mp3",
+   "sentence_id": "ar-c2-day10-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ السُّؤَالَ لَيْسَ كَيْفَ نَنْسَى المَوْتَ، بَلْ كَيْفَ نَعِيشُ بِحَيْثُ لَا يَكُونُ مَجِيئُهُ إِلَيْنَا خَبَرًا سَيِّئًا.",
+   "ar": "The truth is that the question is not how we forget death but how we live so that its coming is not bad news. (الحقيقة أنّ; ليس كيف ... بل كيف; بحيث لا يكونُ; مجيئُه إلينا خبرًا سيّئًا)",
+   "bytes": 65325
+  }
+ ]
+}
