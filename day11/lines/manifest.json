@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ar-c2-day11-s01",
+   "en": "لَقَدْ تَعَلَّمَ الإِنْسَانُ أَنْ يَصْنَعَ سِلَاحًا أَقْوَى مِنْ فَهْمِهِ بِمَرَّاتٍ، وَهَذَا هُوَ الفَرْقُ بَيْنَ القُدْرَةِ وَالحِكْمَةِ.",
+   "ar": "Man has learned to make weapons many times stronger than his understanding, and that is the difference between power and wisdom. (لقد + past; أقوى من ... بمرّاتٍ; الفرقُ بين ... )",
+   "bytes": 67821
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ar-c2-day11-s02",
+   "en": "أَلَا يَسْأَلُ مَنْ يُشْعِلُ الحَرْبَ: مَاذَا سَيَبْقَى بَعْدَهَا مِنَ البَيْتِ الَّذِي أَرَادَ أَنْ يُنْقِذَهُ؟",
+   "ar": "Does the one who lights a war ever ask what will be left of the house he meant to save? (ألا is the interrogative of reproach; من يُشعل; الذي أراد أنْ يُنقذَه)",
+   "bytes": 51501
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ar-c2-day11-s03",
+   "en": "إِنَّمَا تُعْرَفُ قِيمَةُ السَّلَامِ عِنْدَ مَنْ رَأَى الحَرْبَ، وَمَنْ لَمْ يَرَهَا يَظُنُّهُ كَلِمَةً تُقَالُ فِي الخِطَابَاتِ.",
+   "ar": "The value of peace is known only to one who has seen war; whoever has not seen it takes peace for a word said in speeches. (إنّما; عند من رأى; من لم يرها; يظنّه كلمةً تُقالُ, passive)",
+   "bytes": 65325
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ar-c2-day11-s04",
+   "en": "رُبَّ حَرْبٍ قِيلَ إِنَّهَا الأَخِيرَةُ، ثُمَّ وَلَدَتْ حَرْبًا أُخْرَى فِي جِيلٍ لَمْ يَكُنْ قَدْ وُلِدَ بَعْدُ.",
+   "ar": "Many a war was called the last, and then gave birth to another war in a generation not yet born. (رُبَّ; قيل إنّها passive; وَلَدَتْ; لم يكن قد وُلد, passive)",
+   "bytes": 62061
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ar-c2-day11-s05",
+   "en": "بَيْدَ أَنَّ السَّلَامَ لَيْسَ غِيَابَ الحَرْبِ، وَإِنَّمَا حَالَةٌ يَحْتَاجُ مَنْ يَبْنِيهَا إِلَى صَبْرٍ أَكْثَرَ مِمَّا يَحْتَاجُهُ مَنْ يُشْعِلُ النَّارَ.",
+   "ar": "Yet peace is not the absence of war but a condition whose builder needs more patience than the one who starts the fire. (بيد أنّ; ليس غيابَ; وإنّما حالةٌ; مَن يبنيها; أكثر مما)",
+   "bytes": 79149
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ar-c2-day11-s06",
+   "en": "لَا سِيَّمَا أَنَّ الَّذِينَ يَقَرِّرُونَ الحَرْبَ لَا يُرْسِلُونَ أَبْنَاءَهُمْ إِلَيْهَا، وَهَذَا وَحْدَهُ يَكْفِي لِأَنْ نَشُكَّ فِي كُلِّ خُطْبَةٍ عَنْ الشَّرَفِ.",
+   "ar": "Especially since those who decide on war do not send their own sons into it, and that alone is enough to make us doubt every speech about honour. (لا سيّما أنّ; الذين يقرّرون; لا يرسلون; وهذا وحده يكفي لِأنْ نشكَّ)",
+   "bytes": 78189
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ar-c2-day11-s07",
+   "en": "وَمَا يُوقَّعُ فِي مَكْتَبٍ مِنْ اِتِّفَاقٍ لَا يُنْهِي حَرْبًا إِنْ لَمْ يُوقَّعْ فِي القُلُوبِ، فَالاتِّفَاقُ الَّذِي يُفْرَضُ بِالقُوَّةِ يَحْمِلُ بَذْرَةَ الحَرْبِ القَادِمَةِ.",
+   "ar": "A treaty signed in an office does not end a war unless it is signed in the hearts: an agreement imposed by force carries the seed of the next war. (ما يُوقَّع, passive; لا يُنهي ... إنْ لم يوقَّعْ; الاتّفاقُ الذي يُفرضُ, passive)",
+   "bytes": 95085
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ar-c2-day11-s08",
+   "en": "كَأَنَّ الأُمَمَ تَحْتَاجُ إِلَى عَدُوٍّ لِتَعْرِفَ نَفْسَهَا، فَإِذَا لَمْ تَجِدْ عَدُوًّا صَنَعَتْهُ مِنْ جَارِهَا أَوْ مِنْ أَقَلِّيَّةٍ فِيهَا.",
+   "ar": "It is as if nations needed an enemy in order to know themselves, and when they find none they manufacture one from a neighbour or a minority within. (كأنّ; لِتعرفَ; فإذا لم تجدْ; صنعتْه)",
+   "bytes": 77421
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ar-c2-day11-s09",
+   "en": "وَمَا أَسْهَلَ أَنْ تُقَالَ كَلِمَةُ حَرْبٍ، وَمَا أَصْعَبَ أَنْ تُبْطَلَ، فَالكَلِمَةُ تَخْرُجُ فِي لَحْظَةٍ وَتَبْقَى أَثَرُهَا أَجْيَالًا.",
+   "ar": "How easy it is to say the word war and how hard to unsay it: the word leaves in an instant and its trace lasts for generations. (ما أسهلَ / ما أصعبَ, exclamatory; أنْ تُقالَ / أنْ تُبطلَ, passive; تبقى أثرُها, the subject أثرُها)",
+   "bytes": 76845
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ar-c2-day11-s10",
+   "en": "وَالحَقِيقَةُ، وَإِنْ كَرِهَهَا مَنْ يَرْبَحُ مِنَ الحَرْبِ، أَنَّ السَّلَامَ أَرْخَصُ ثَمَنًا عَلَى المَدَى الطَّوِيلِ مِنْ كُلِّ نَصْرٍ يُدْفَعُ بِالدَّمِ.",
+   "ar": "The truth, hateful to those who profit from war, is that peace is cheaper in the long run than any victory paid for in blood. (وإنْ كرِهَها, concessive; مَن يربح; أرخصُ ثمنًا, elative with تمييز; نصرٍ يُدفع passive)",
+   "bytes": 77805
+  }
+ ]
+}
