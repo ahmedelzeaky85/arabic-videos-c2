@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ar-c2-day05-s01",
+   "en": "لَيْسَ الجَمَالُ مَا يُعْجِبُ النَّاظِرَ، وَإِنَّمَا مَا يَبْقَى فِي النَّفْسِ بَعْدَ أَنْ يَغِيبَ عَنِ العَيْنِ.",
+   "ar": "Beauty is not what pleases the onlooker but what stays in the soul after it has gone from the eye. (ليس ... وإنّما; ما يبقى; بعد أنْ يغيبَ)",
+   "bytes": 58221
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ar-c2-day05-s02",
+   "en": "أَلَمْ تَرَ أَنَّ الصُّورَةَ الَّتِي تَبْقَى فِي الذَّاكِرَةِ لَيْسَتْ دَائِمًا أَجْمَلَ مَا رَأَيْنَا، وَإِنَّمَا أَصْدَقَ مَا شَعَرْنَا؟",
+   "ar": "Do you not see that the image that stays in memory is not always the most beautiful thing we saw but the truest thing we felt? (ألم ترَ = do you not see; ليست دائمًا أجملَ; وإنّما أصدقَ; ما رأينا / ما شعرنا)",
+   "bytes": 67821
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ar-c2-day05-s03",
+   "en": "إِنَّ الحَقِيقَةَ، إِذَا عُرِيَتْ مِنْ كُلِّ جَمَالٍ، لَا تَقْتُلُ الجَمَالَ بَلْ تَقْتُلُ نَفْسَهَا، فَلَا أَحَدَ يَحْمِلُ حَقِيقَةً بِلَا صُورَةٍ.",
+   "ar": "The truth, stripped of all beauty, does not kill beauty but kills itself, for no one carries a truth with no image. (إنّ; إذا عُرِيَتْ, passive; لا تقتلْ ... بل; لا أحدَ يحمل)",
+   "bytes": 86829
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ar-c2-day05-s04",
+   "en": "رُبَّ لَوْحَةٍ قِيلَ عَنْهَا إِنَّهَا لَا تُشْبِهُ شَيْئًا، ثُمَّ اِكْتَشَفَ النَّاسُ بَعْدَ خَمْسِينَ سَنَةً أَنَّهَا تُشْبِهُهُمْ.",
+   "ar": "Many a painting was said to resemble nothing, and fifty years later people discovered that it resembled them. (رُبَّ; قيل عنها, passive; إنّها; ثمّ اكتشف)",
+   "bytes": 72045
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ar-c2-day05-s05",
+   "en": "بَيْدَ أَنَّ الحُكْمَ عَلَى الجَمَالِ يَتَغَيَّرُ بِتَغَيُّرِ العُصُورِ، وَهَذَا يَدُلُّ عَلَى أَنَّ فِي الأَمْرِ مَا هُوَ أَبْعَدُ مِنَ الذَّوْقِ الفَرْدِيِّ.",
+   "ar": "Yet the judgement of beauty changes as the ages change, and that points to something in the matter further than individual taste. (بيد أنّ; يتغيّر بتغيّر, masdar; يدلّ على أنّ; ما هو أبعدُ من)",
+   "bytes": 73581
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ar-c2-day05-s06",
+   "en": "كَأَنَّ الفَنَّ يَقُولُ مَا لَا تَسْتَطِيعُ اللُّغَةُ قَوْلَهُ، ثُمَّ يَتْرُكُ لَنَا اللُّغَةَ لِنُفَسِّرَ مَا قَالَهُ.",
+   "ar": "It is as if art said what language cannot say, then left us language to interpret what it said. (كأنّ; ما لا تستطيع اللغةُ قولَه; ثمّ يترك لنا اللغةَ لِنُفسِّرَ, purpose)",
+   "bytes": 55341
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ar-c2-day05-s07",
+   "en": "لَا سِيَّمَا أَنَّ الجَمَالَ الَّذِي يُقَالُ عَنْهُ إِنَّهُ بِلَا فَائِدَةٍ هُوَ أَكْثَرُ مَا يَحْتَاجُ إِلَيْهِ الإِنْسَانُ فِي سَاعَةِ ضِيقٍ.",
+   "ar": "Especially since the beauty that is said to be useless is what a person needs most in a hard hour. (لا سيّما أنّ; الذي يقال عنه إنّه; أكثرُ ما يحتاج إليه)",
+   "bytes": 66285
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ar-c2-day05-s08",
+   "en": "وَمَنْ قَالَ إِنَّ الحَقَّ وَالجَمَالَ لَا يَجْتَمِعَانِ فَلْيَنْظُرْ إِلَى قَطْرَةِ المَاءِ عَلَى وَرَقَةٍ بَعْدَ المَطَرِ.",
+   "ar": "Whoever says truth and beauty do not meet should look at a drop of water on a leaf after rain. (ومن قال إنّ; لا يجتمعان; فَلْينظرْ, lām al-amr with the jussive)",
+   "bytes": 82029
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ar-c2-day05-s09",
+   "en": "إِنَّمَا يَخْتَلِفُ النَّاسُ فِي الجَمَالِ لِأَنَّ كُلًّا مِنْهُمْ يَرَى فِيهِ مَا يَنْقُصُهُ، لَا مَا يَنْقُصُ اللَّوْحَةَ.",
+   "ar": "People differ over beauty because each of them sees in it what he himself lacks, not what the painting lacks. (إنّما; لأنّ كلًّا منهم; ما ينقصه / ما ينقص اللوحةَ)",
+   "bytes": 58221
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ar-c2-day05-s10",
+   "en": "وَأَخِيرًا، فَإِنَّ الحَقِيقَةَ الَّتِي لَا يُمْكِنُ أَنْ تُقَالَ بِشَكْلٍ جَمِيلٍ هِيَ حَقِيقَةٌ لَمْ تُفْهَمْ بَعْدُ.",
+   "ar": "And finally, a truth that cannot be said beautifully is a truth not yet understood. (فإنّ; التي لا يمكن أنْ تُقالَ, passive; بشكلٍ جميلٍ; لم تُفهمْ, passive)",
+   "bytes": 61869
+  }
+ ]
+}
