@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ar-c2-day22-s01",
+   "en": "لَقَدْ عُلِّقَتْ كَلِمَةُ الحُقُوقِ عَلَى كُلِّ جِدَارٍ، وَقَلَّ مَنْ يَسْأَلُ: مَنْ يَضْمَنُهَا إِذَا خُولِفَتْ؟",
+   "ar": "The word rights has been hung on every wall, and few ask who guarantees them when they are violated. (لقد + past; عُلِّقت passive; قلَّ من يسألُ; إذا خُولفت passive)",
+   "bytes": 63405
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ar-c2-day22-s02",
+   "en": "أَلَيْسَ مِنَ الغَرِيبِ أَنْ نَتَحَدَّثَ عَنْ حُقُوقٍ لَا يَعْرِفُهَا صَاحِبُهَا، ثُمَّ نَلُومُهُ عَلَى أَنَّهُ لَمْ يُطَالِبْ بِهَا؟",
+   "ar": "Is it not strange that we speak of rights their owner does not know, then blame him for not claiming them? (أليس من الغريب أنْ; لا يعرفها صاحبُها; أنّه لم يطالبْ بها)",
+   "bytes": 65901
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ar-c2-day22-s03",
+   "en": "إِنَّمَا تَصِيرُ الحُقُوقُ حَقِيقَةً حِينَ تَكُونُ قَابِلَةً لِلتَّقَاضِي، وَمَا لَا يُمْكِنُ رَفْعُهُ إِلَى قَاضٍ لَيْسَ حَقًّا بَلْ وَعْدًا فِي وَرَقَةٍ.",
+   "ar": "Rights become real when they can be litigated; what cannot be brought before a judge is not a right but a promise on paper. (إنّما; حين تكون قابلةً; ما لا يمكن رفعُه; ليس حقًّا; وعدًا)",
+   "bytes": 87789
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ar-c2-day22-s04",
+   "en": "رُبَّ دَسْتُورٍ كَفَلَ كُلَّ شَيْءٍ وَحَمَى لَا شَيْئًا، وَرُبَّ عُرْفٍ غَيْرِ مَكْتُوبٍ حَمَى أَكْثَرَ مِمَّا حَمَاهُ الدَّسْتُورُ.",
+   "ar": "Many a constitution has guaranteed everything and protected nothing, and many an unwritten custom has protected more than the constitution did. (رُبَّ twice; كفلَ ... وحمى; ما حماه الدستورُ)",
+   "bytes": 75885
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ar-c2-day22-s05",
+   "en": "بَيْدَ أَنَّ المُوَاطَنَةَ لَيْسَتْ وَرَقَةً تُحْمَلُ، وَإِنَّمَا عَلَاقَةٌ تُبْنَى، فَمَنْ طَالَبَ بِالحُقُوقِ وَلَمْ يَعْرِفْ لَهُ وَاجِبًا لَمْ يَكُنْ مُوَاطِنًا بَلْ مُسْتَفِيدًا.",
+   "ar": "Yet citizenship is not a paper carried but a relation built: whoever demands rights and knows no duty is not a citizen but a beneficiary. (بيد أنّ; ليست ورقةً; وإنّما علاقةٌ; فمن طالب; لم يكنْ مواطنًا بل مستفيدًا)",
+   "bytes": 97389
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ar-c2-day22-s06",
+   "en": "لَا سِيَّمَا أَنَّ الحَقَّ الَّذِي لَا يَعْرِفُهُ صَاحِبُهُ يَضِيعُ بِلَا أَنْ يَشْعُرَ أَحَدٌ أَنَّهُ ضَاعَ، وَهَذَا أَخْطَرُ مِنْ سَلْبِهِ بِالقُوَّةِ لِأَنَّهُ لَا يُقَاوَمُ.",
+   "ar": "Especially since a right its owner does not know is lost without anyone noticing it was lost, and that is more dangerous than seizing it by force because no one resists. (لا سيّما أنّ; الذي لا يعرفه; بلا أنْ يشعرَ; أخطرُ من سلبِه; لأنه لا يقاومُ)",
+   "bytes": 87789
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ar-c2-day22-s07",
+   "en": "كَأَنَّ الحُقُوقَ بِنَاءٌ لَا يُرَى، يَحْمِيهِ أَنَّ النَّاسَ يَعْرِفُونَهُ، فَإِذَا جَهِلُوهُ سَقَطَ بِلَا أَنْ يَمَسَّهُ أَحَدٌ.",
+   "ar": "It is as if rights were an invisible structure protected by people knowing it, so when they do not know it, it collapses without anyone touching it. (كأنّ; بناءٌ لا يُرى; يحميه أنّ; إذا جهلوه; بلا أنْ يمسَّه)",
+   "bytes": 72429
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ar-c2-day22-s08",
+   "en": "وَمَا أَغْبَنَ أَنْ نُبْدِلَ حَقًّا بِخِدْمَةٍ، فَالحَقُّ لَا يُشْكَرُ عَلَيْهِ صَاحِبُهُ لِأَنَّهُ لَيْسَ مِنَّةً، وَمَنْ أَرَادَ الشُّكْرَ فَلْيُعْطِ صَدَقَةً لَا حَقًّا.",
+   "ar": "How foolish it is to trade a right for a service: no one is thanked for a right because it is not a favour, and whoever wants thanks should give charity, not a right. (ما أغبنَ; أنْ نبدلَ; ليس منّةً; فَلْيُعطِ, lām al-amr; صدقةً لا حقًّا)",
+   "bytes": 111789
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ar-c2-day22-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ كَمْ حَقًّا كُتِبَ لَنَا، وَإِنَّمَا كَمْ حَقًّا نَعْرِفُ أَنَّهُ لَنَا وَنَسْتَطِيعُ أَنْ نُدَافِعَ عَنْهُ إِذَا اِنْتُهِكَ.",
+   "ar": "The question is not how many rights were written for us but how many we know to be ours and can defend when violated. (إنّ; ليس كم ... وإنّما كم; نعرف أنّه لنا; إذا انتُهك, passive)",
+   "bytes": 71085
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ar-c2-day22-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الأُمَمَ لَا تُبْنَى بِالحُقُوقِ وَحْدَهَا، وَإِنَّمَا بِالحُقُوقِ وَالوَاجِبَاتِ مَعًا، فَالحَقُّ بِلَا وَاجِبٍ اِمْتِيَازٌ، وَالوَاجِبُ بِلَا حَقٍّ عُبُودِيَّةٌ.",
+   "ar": "The truth is that nations are not built on rights alone but on rights and duties together: a right without a duty is a privilege, and a duty without a right is servitude. (الحقيقة أنّ; لا تُبنى بـ; وإنّما بـ; حقٌّ بلا واجبٍ امتيازٌ; عبوديّةٌ)",
+   "bytes": 98541
+  }
+ ]
+}
