@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ar-c2-day21-s01",
+   "en": "لَقَدْ قِيلَ إِنَّ العَدْلَ أَسَاسُ المُلْكِ، وَقِيلَ إِنَّ الرَّحْمَةَ أَسَاسُهُ، وَالحَقِيقَةُ أَنَّ إِحْدَاهُمَا بِلَا الأُخْرَى تَصِيرُ نَقِيضَ نَفْسِهَا.",
+   "ar": "It has been said that justice is the foundation of rule and that mercy is; the truth is that either without the other turns into its own opposite. (لقد + past; قيل passive; إحداهما بلا الأخرى; نقضَ نفسها)",
+   "bytes": 80109
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ar-c2-day21-s02",
+   "en": "أَلَا يَعْلَمُ مَنْ يَشْفَعُ لِقَرِيبِهِ أَنَّ رَحْمَتَهُ لَهُ قَدْ تَكُونُ ظُلْمًا لِمَنْ لَا يَجِدُ مَنْ يَشْفَعُ لَهُ؟",
+   "ar": "Does the one who intercedes for his relative not know that his mercy for him may be injustice to the one who finds no intercessor? (ألا يعلمُ; من يشفع; رحمتَه له; ظلمًا لمن لا يجدُ)",
+   "bytes": 55725
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ar-c2-day21-s03",
+   "en": "إِنَّمَا تَكُونُ الرَّحْمَةُ فَضِيلَةً حِينَ تَأْتِي بَعْدَ العَدْلِ لَا قَبْلَهُ، فَأَمَّا الَّتِي تَأْتِي بَدَلًا مِنْهُ فَهِيَ اِسْتِبْدَادٌ لَطِيفٌ.",
+   "ar": "Mercy is a virtue only when it comes after justice and not before it; the mercy that comes instead of it is a gentle tyranny. (إنّما; حين تأتي; فأمّا التي تأتي بدلًا منه; استبدادٌ لطيفٌ)",
+   "bytes": 73965
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ar-c2-day21-s04",
+   "en": "رُبَّ عَفْوٍ عَنْ قَادِرٍ أَصْلَحَ مَا لَا تُصْلِحُهُ عُقُوبَةٌ، وَرُبَّ عَفْوٍ عَنْ ضَعِيفٍ شَجَّعَهُ عَلَى أَنْ يُعِيدَ مَا فَعَلَ.",
+   "ar": "Many a pardon by one who had the power has mended what no punishment could, and many a pardon of the weak has encouraged him to repeat what he did. (رُبَّ twice; عن قادرٍ; ما لا تُصلحه عقوبةٌ; أنْ يُعيدَ)",
+   "bytes": 74541
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ar-c2-day21-s05",
+   "en": "بَيْدَ أَنَّ النَّاسَ يَخْلِطُونَ بَيْنَ الرَّحْمَةِ وَالضَّعْفِ، فَيَظُنُّونَ أَنَّ مَنْ يَعْفُو عَاجِزٌ عَنِ العِقَابِ، وَالفَرْقُ بَيْنَهُمَا هُوَ مِقْدَارُ مَا يَمْلِكُهُ العَافِي.",
+   "ar": "Yet people confuse mercy with weakness, thinking that whoever pardons is unable to punish, when the difference between the two is how much power the pardoner holds. (بيد أنّ; يخلطون بين; عاجزٌ عن; الفرقُ بينهما هو مقدارُ ما يملكه)",
+   "bytes": 101229
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ar-c2-day21-s06",
+   "en": "لَا سِيَّمَا أَنَّ العَدْلَ إِذَا غَابَ لَمْ تَبْقَ لِلرَّحْمَةِ قِيمَةٌ، فَالمَرْحُومُ بِغَيْرِ عَدْلٍ يَشْعُرُ أَنَّهُ أُعْطِيَ صَدَقَةً لَا حَقًّا، وَالصَّدَقَةُ تُذِلُّ.",
+   "ar": "Especially since when justice is absent mercy loses its value: the one shown mercy without justice feels he was given charity rather than a right, and charity humbles. (لا سيّما أنّ; إذا غابَ; لم تبقَ; يشعر أنّه أُعطيَ, passive; صدقةً لا حقًّا)",
+   "bytes": 93165
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ar-c2-day21-s07",
+   "en": "كَأَنَّ العَدْلَ نَظَرٌ إِلَى النَّاسِ بِعَيْنٍ وَاحِدَةٍ، وَالرَّحْمَةَ نَظَرٌ إِلَى كُلِّ وَاحِدٍ بِعَيْنِهِ، وَمَنْ نَظَرَ بِعَيْنٍ وَاحِدَةٍ فَقَطْ أَغْفَلَ الفَرْقَ بَيْنَ الحَاجَاتِ.",
+   "ar": "It is as if justice looked at people with one eye while mercy looked at each one with his own eye, and whoever looks with one eye alone ignores the difference between needs. (كأنّ; بعينٍ واحدةٍ; بكلّ واحدٍ بعينه; من نظرَ; أغفلَ الفرقَ)",
+   "bytes": 98925
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ar-c2-day21-s08",
+   "en": "وَمَا أَصْعَبَ أَنْ تَعْدِلَ وَأَنْتَ تَعْلَمُ أَنَّ العَدْلَ سَيُؤْلِمُ مَنْ تُحِبُّ، وَهَذَا هُوَ الاِخْتِبَارُ الَّذِي يَفْصِلُ بَيْنَ مَنْ يَحْكُمُ وَمَنْ يَتَحَكَّمُ.",
+   "ar": "How hard it is to be just while knowing that justice will pain those you love, and this is the test that separates one who governs from one who tyrannises. (ما أصعبَ; أنْ تعدلَ; وأنت تعلم hāl; من تحبّ; الذي يفصلُ بين من يحكم ومن يتحكّم)",
+   "bytes": 78189
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ar-c2-day21-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ هَلْ نَرْحَمُ، وَإِنَّمَا مَنْ نَرْحَمُ أَوَّلًا، فَالتَّرْتِيبُ نَفْسُهُ يَكْشِفُ مَا إِذَا كَانَتْ رَحْمَتُنَا فَضِيلَةً أَمْ مُحَابَاةً.",
+   "ar": "The question is not whether we show mercy but whom we show it to first: the order itself reveals whether our mercy is a virtue or favouritism. (إنّ; ليس هل ... وإنّما من نرحمُ; الترتيبُ نفسُه; ما إذا كانت; محاباةً)",
+   "bytes": 95469
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ar-c2-day21-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الرَّحْمَةَ الَّتِي لَا تَحْمِي المُجْتَمَعَ مِنْ ظَالِمِهِ لَيْسَتْ رَحْمَةً، وَإِنَّمَا هِيَ تَأْجِيلُ عُقُوبَةٍ سَيَدْفَعُ ثَمَنَهَا غَيْرُهُ بَعْدَ سَنَوَاتٍ.",
+   "ar": "The truth is that mercy which does not protect the community from its wrongdoer is not mercy but a postponement of a punishment someone else will pay for years later. (الحقيقة أنّ; التي لا تحمي; ليست رحمةً; وإنّما هي تأجيلُ; سيدفع ثمنَها غيرُه)",
+   "bytes": 99309
+  }
+ ]
+}
