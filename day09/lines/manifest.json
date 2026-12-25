@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ar-c2-day09-s01",
+   "en": "لَقَدْ كَانَ الشَّكُّ أَوَّلَ خُطْوَةٍ فِي كُلِّ عِلْمٍ نَعْرِفُهُ، وَمَنْ لَمْ يَشُكَّ فِيمَا يَعْرِفُ لَمْ يَزِدْ عَلَيْهِ حَرْفًا.",
+   "ar": "Doubt was the first step in every science we know, and whoever has not doubted what he knows has never added a letter to it. (لقد + past; كلِّ علمٍ نعرفه; لم يشكَّ; لم يزدْ عليه)",
+   "bytes": 67245
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ar-c2-day09-s02",
+   "en": "إِنَّ اليَقِينَ الَّذِي يُطْلَبُ فِي غَيْرِ مَوْضِعِهِ لَا يُطْمَئِنُّ، وَإِنَّمَا يُخْفِي القَلَقَ تَحْتَ لُغَةٍ حَاسِمَةٍ يَسْتَعْمِلُهَا صَاحِبُهَا لِيُقْنِعَ نَفْسَهُ أَوَّلًا.",
+   "ar": "Certainty sought in the wrong place does not bring calm; it hides anxiety under decisive language its owner uses to convince himself first. (إنّ; الذي يُطلب passive; لا يطمئنّ ... وإنّما يُخفي; لغةٍ حاسمةٍ يستعملها; ليُقنعَ نفسَه)",
+   "bytes": 95661
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ar-c2-day09-s03",
+   "en": "أَلَا يَجِبُ أَنْ نَسْأَلَ أَنْفُسَنَا: كَمْ يَقِينًا حَمَلْنَاهُ عَنْ أَبِينَا وَلَمْ نَخْتَبِرْهُ مَرَّةً وَاحِدَةً فِي حَيَاتِنَا؟",
+   "ar": "Should we not ask ourselves how many certainties we carried from our fathers and never once tested in our lives? (ألا يجب أنْ; كم الخبرية = how many; يقينًا, the تمييز; ولم نختبرْه)",
+   "bytes": 72429
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ar-c2-day09-s04",
+   "en": "إِنَّمَا يَصِيرُ الشَّكُّ مَرَضًا حِينَ لَا يَتَوَقَّفُ عِنْدَ حَدٍّ، وَيَصِيرُ عِلْمًا حِينَ يَعْرِفُ مَتَى يَقِفُ لِيَبْنِيَ عَلَى مَا وَصَلَ إِلَيْهِ.",
+   "ar": "Doubt becomes an illness when it knows no limit, and becomes knowledge when it knows when to stop and build on what it reached. (إنّما; حين لا يتوقّفُ; حين يعرف; متى يقفُ; ما وصل إليه)",
+   "bytes": 82221
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ar-c2-day09-s05",
+   "en": "رُبَّ يَقِينٍ كَاذِبٍ أَرَاحَ صَاحِبَهُ عِشْرِينَ سَنَةً، ثُمَّ كَلَّفَهُ عِشْرِينَ أُخْرَى لِيَتَخَلَّصَ مِنْهُ.",
+   "ar": "Many a false certainty has given its owner twenty years of ease, then cost him twenty more to be rid of it. (رُبَّ; أراحَ; كلَّفَه; لِيَتخلّصَ, purpose)",
+   "bytes": 66669
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ar-c2-day09-s06",
+   "en": "بَيْدَ أَنَّ الشَّكَّ الَّذِي يُعْلَنُ أَسْهَلُ مِنَ اليَقِينِ الَّذِي يُعْلَنُ، فَالأَوَّلُ يَتْرُكُ لِصَاحِبِهِ بَابًا، وَالثَّانِي يُغْلِقُهُ عَلَيْهِ إِنْ أَخْطَأَ.",
+   "ar": "Yet doubt declared aloud is easier than certainty declared aloud: the first leaves its owner a door, the second shuts it on him if he is wrong. (بيد أنّ; الذي يُعلن passive twice; يترك لصاحبه بابًا; يُغلقه عليه)",
+   "bytes": 88749
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ar-c2-day09-s07",
+   "en": "لَا سِيَّمَا أَنَّ النَّاسَ يَحْتَمِلُونَ مَنْ يَشُكُّ أَكْثَرَ مِمَّا يَحْتَمِلُونَ مَنْ يَجْزِمُ، لِأَنَّ الشَّاكَّ يَتْرُكُ لَهُمْ مَكَانًا لِيُفَكِّرُوا.",
+   "ar": "Especially since people tolerate the doubter more than the man who asserts, because the doubter leaves them room to think. (لا سيّما أنّ; أكثر مما; لأنّ; يترك لهم مكانًا)",
+   "bytes": 68781
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ar-c2-day09-s08",
+   "en": "كَأَنَّ اليَقِينَ لَيْسَ نِهَايَةَ الطَّرِيقِ، وَإِنَّمَا مَحَطَّةٌ نَسْتَرِيحُ فِيهَا قَلِيلًا قَبْلَ أَنْ يَبْدَأَ السُّؤَالُ مِنْ جَدِيدٍ.",
+   "ar": "It is as if certainty were not the end of the road but a station where we rest a little before the question begins again. (كأنّ; ليس نهايةَ; وإنّما محطةٌ; قبل أنْ يبدأَ; من جديدٍ)",
+   "bytes": 66285
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ar-c2-day09-s09",
+   "en": "وَمَا أَصْعَبَ أَنْ تَتْرُكَ يَقِينًا كَانَ لَكَ سَنَدًا، فَإِنَّ النَّاسَ لَا يَتْرُكُونَ مَا يُرِيحُهُمْ إِلَّا حِينَ يَكُونُ البَقَاءُ عَلَيْهِ أَشَقَّ مِنْ تَرْكِهِ.",
+   "ar": "How hard it is to leave a certainty that was a support, for people abandon what comforts them only when holding it becomes harder than letting it go. (ما أصعبَ; أنْ تتركَ; كان لك سندًا; لا يتركون ... إلا حين; أشقَّ من)",
+   "bytes": 87405
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ar-c2-day09-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ أَشْجَعَ النَّاسِ لَيْسَ مَنْ لَا يَشُكُّ، وَإِنَّمَا مَنْ يَشُكُّ فِي نَفْسِهِ أَكْثَرَ مِمَّا يَشُكُّ فِي غَيْرِهِ، ثُمَّ يَعْمَلُ مَعَ ذَلِكَ.",
+   "ar": "The truth is that the bravest person is not the one who never doubts but the one who doubts himself more than he doubts others, and still acts. (الحقيقة أنّ; ليس من لا يشكّ; وإنّما من يشكّ; أكثر مما; ثمّ يعمل مع ذلك)",
+   "bytes": 84141
+  }
+ ]
+}
