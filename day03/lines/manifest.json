@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "ar-c2-day03-s01",
+   "en": "لَيْسَتِ الفَلْسَفَةُ عِلْمًا يُدَرَّسُ، بَلْ سُؤَالٌ يُطْرَحُ فِي كُلِّ مَوْقِفٍ لَا نَعْرِفُ فِيهِ مَا نَفْعَلُ.",
+   "ar": "Philosophy is not a subject taught but a question asked in every situation where we do not know what to do. (ليست ... بل; يُدرَّس passive; موقفٍ لا نعرف فيه)",
+   "bytes": 67821
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "ar-c2-day03-s02",
+   "en": "أَلَا نَسْأَلُ أَنْفُسَنَا حِينَ نُسْرِعُ: لِمَاذَا نُسْرِعُ، وَإِلَى أَيْنَ، وَمَنْ سَيَرْبَحُ مِنْ سُرْعَتِنَا؟",
+   "ar": "Do we not ask ourselves when we hurry: why are we hurrying, towards what, and who will profit from our speed? (ألا is the interrogative of reproach; حين نسرع; من سيربح)",
+   "bytes": 59181
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "ar-c2-day03-s03",
+   "en": "إِنَّ أَكْثَرَ مَا نُسَمِّيهِ حَقَائِقَ لَيْسَ إِلَّا عَادَاتٍ نُكَرِّرُهَا حَتَّى تَبْدُوَ لَنَا طَبِيعَةً ثَانِيَةً.",
+   "ar": "Most of what we call truths is nothing but habits we repeat until they come to look like a second nature. (إنّ; ما نسمّيه; ليس إلا; حتى + subjunctive; تَبدُوَ لنا)",
+   "bytes": 65325
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "ar-c2-day03-s04",
+   "en": "مَنْ لَمْ يَشُكَّ فِي مُسَلَّمَاتِهِ لَمْ يَمْلِكْهَا، وَإِنَّمَا مَلَكَتْهُ وَهُوَ يَظُنُّ أَنَّهُ يَمْلِكُهَا.",
+   "ar": "Whoever has never doubted his assumptions does not own them; they own him while he thinks he owns them. (من لم يشكَّ; لم يملكْها; وإنّما ملكَتْه; وهو يظنّ, hāl)",
+   "bytes": 60909
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "ar-c2-day03-s05",
+   "en": "كَثِيرًا مَا نَطْلُبُ مِنَ الفَلْسَفَةِ أَنْ تُرِيحَنَا، وَهِيَ لَمْ تُوجَدْ لِتُرِيحَ، بَلْ لِتُقْلِقَ مَا اِسْتَرَاحَ إِلَيْهِ العَقْلُ بِغَيْرِ سَبَبٍ.",
+   "ar": "We often ask philosophy to set us at ease, and it was not made to ease but to unsettle what the mind had settled on without reason. (كثيرًا ما; أنْ تُريحَنا; لم توجدْ, passive; لِتُريحَ and لِتُقلقَ mark purpose; ما استراح إليه)",
+   "bytes": 77805
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "ar-c2-day03-s06",
+   "en": "إِنَّ سُؤَالَ الطِّفْلِ: لِمَاذَا؟ أَصْدَقُ مِنْ جَوَابِ الكَبِيرِ الَّذِي لَمْ يَعُدْ يَسْأَلُ.",
+   "ar": "The child's question, why, is truer than the answer of the grown man who has stopped asking. (إنّ opens the nominal sentence; أصدقُ من; الذي لم يعدْ يسألُ)",
+   "bytes": 51885
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "ar-c2-day03-s07",
+   "en": "وَمَا الحَيَاةُ إِلَّا سِلْسِلَةٌ مِنَ الاِخْتِيَارَاتِ الصَّغِيرَةِ الَّتِي نَظُنُّهَا بِلَا أَهَمِّيَّةٍ، ثُمَّ نَكْتَشِفُ أَنَّهَا كَانَتْ كُلَّ شَيْءٍ.",
+   "ar": "Life is nothing but a chain of small choices we think unimportant, then discover were everything. (وما ... إلا = only; التي نظنّها بلا أهمية; ثمّ نكتشف أنّها)",
+   "bytes": 98925
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "ar-c2-day03-s08",
+   "en": "لَوْ عَرَفَ الإِنْسَانُ نَتِيجَةَ كُلِّ فِعْلٍ لَهُ لَتَوَقَّفَ عَنِ الحَيَاةِ، وَلِهَذَا جُعِلَ الجَهْلُ بِالغَدِ رَحْمَةً لَا نَقْصًا.",
+   "ar": "If a person knew the outcome of every act he would stop living, and that is why ignorance of tomorrow was made a mercy and not a defect. (لو + past with لَـ; جُعِلَ, passive; رحمةً لا نقصًا)",
+   "bytes": 85869
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "ar-c2-day03-s09",
+   "en": "إِنَّمَا يُفْلِحُ فِي الفَلْسَفَةِ مَنْ يَحْمِلُ سُؤَالَهُ إِلَى السُّوقِ، لَا مَنْ يَتْرُكُهُ فِي الكِتَابِ.",
+   "ar": "Only the one who carries his question into the market succeeds in philosophy, not the one who leaves it in the book. (إنّما restricts; من يحمل; لا من يتركه)",
+   "bytes": 55149
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "ar-c2-day03-s10",
+   "en": "وَأَعْجَبُ مَا فِي الأَمْرِ أَنَّنَا نُحْسِنُ الكَلَامَ عَنِ الحَيَاةِ وَنُسِيءُ العَيْشَ فِيهَا، وَالفَرْقُ بَيْنَ اللُّغَةِ وَالسُّلُوكِ هُوَ مَوْضِعُ الفَلْسَفَةِ.",
+   "ar": "The strangest thing is that we speak well about life and live it badly, and the gap between language and conduct is where philosophy belongs. (أعجبُ ما في الأمر أنّنا; نحسن / نسيء; الفرقُ بين ... هو موضعُ)",
+   "bytes": 85485
+  }
+ ]
+}

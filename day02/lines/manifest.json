@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "ar-c2-day02-s01",
+   "en": "لَا تَقُومُ الحَدَاثَةُ عَلَى هَدْمِ التُّرَاثِ، كَمَا لَا يَقُومُ التُّرَاثُ عَلَى إِغْلَاقِ بَابِ الحَدَاثَةِ، وَإِنَّمَا يَقُومَانِ مَعًا عَلَى الفَهْمِ.",
+   "ar": "Modernity is not built on demolishing heritage, just as heritage is not built on shutting the door of modernity; both are built on understanding. (لا ... كما لا; وإنّما; يقوم على)",
+   "bytes": 77805
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "ar-c2-day02-s02",
+   "en": "مَنْ قَرَأَ تُرَاثَهُ قِرَاءَةً نَقْدِيَّةً لَمْ يَعُدْ أَسِيرًا لَهُ، وَمَنْ قَرَأَهُ قِرَاءَةً تَقْدِيسِيَّةً بَقِيَ فِيهِ طِفْلًا.",
+   "ar": "Whoever reads his heritage critically is no longer its prisoner, and whoever reads it as sacred stays a child inside it. (قراءةً نقديةً, maf'ul mutlaq with its adjective; لم يعدْ; بقيَ ... طفلًا)",
+   "bytes": 78381
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "ar-c2-day02-s03",
+   "en": "إِنَّ الأُمَمَ الَّتِي تَقْطَعُ مَاضِيَهَا لَا تَبْدَأُ مِنَ الصِّفْرِ، بَلْ تَبْدَأُ مِنْ نَقْصٍ لَا تَعْرِفُ لَهُ سَبَبًا.",
+   "ar": "Nations that cut off their past do not begin from zero; they begin from a deficiency whose cause they cannot name. (إنّ; التي تقطع; لا تبدأ من الصفر; بل; نقصٍ لا تعرف له سببًا)",
+   "bytes": 69741
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "ar-c2-day02-s04",
+   "en": "بَيْدَ أَنَّ الحَدَاثَةَ لَيْسَتْ زِيًّا نَلْبَسُهُ، وَإِنَّمَا نَظَرٌ جَدِيدٌ إِلَى القَدِيمِ نَفْسِهِ.",
+   "ar": "Yet modernity is not a costume we put on; it is a new way of looking at the old itself. (بيد أنّ = however; ليست زيًّا; وإنّما نظرٌ; القديمِ نفسِه)",
+   "bytes": 55341
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "ar-c2-day02-s05",
+   "en": "رُبَّ تَقْلِيدٍ حَفِظَ أُمَّةً مِنَ الاِنْحِلَالِ، وَرُبَّ تَجْدِيدٍ سَرَّعَ فِيهِ لِأَنَّهُ لَمْ يَفْهَمْ مَا يُجَدِّدُ.",
+   "ar": "Many a tradition has saved a nation from collapse, and many a renewal has hastened that collapse because it did not understand what it was renewing. (رُبَّ twice; سرّع فيه; لأنه لم يفهمْ ما يجدّدُ)",
+   "bytes": 67629
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "ar-c2-day02-s06",
+   "en": "أَلَمْ يَكُنْ أَجْدَرَ بِنَا أَنْ نَسْأَلَ: تُرَاثُ مَنْ، وَلِمَنْ، وَبِأَيِّ حَقٍّ نَتَحَدَّثُ عَنْهُ؟",
+   "ar": "Would it not have been worthier of us to ask: whose heritage, for whom, and by what right do we speak of it? (ألم يكنْ = was it not; أجدَرَ بـ; the repeated interrogatives تُرَاثُ من, لِمن)",
+   "bytes": 58221
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "ar-c2-day02-s07",
+   "en": "كُلَّمَا اِزْدَادَ اِتِّصَالُنَا بِالعَالَمِ اِزْدَادَتْ حَاجَتُنَا إِلَى مَا يُمَيِّزُنَا فِيهِ، وَإِلَّا صِرْنَا نُسَخًا مُتَكَرِّرَةً.",
+   "ar": "The more connected we become to the world, the more we need what distinguishes us in it; otherwise we become repeated copies. (كلّما ... ازدادت; ما يميّزنا; وإلّا صِرنا)",
+   "bytes": 64365
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "ar-c2-day02-s08",
+   "en": "لَا يَعِيبُ التُّرَاثَ أَنْ يَكُونَ قَدِيمًا، وَإِنَّمَا يَعِيبُهُ أَنْ يُقْرَأَ بِعَيْنٍ لَا تَرَى إِلَّا المَاضِي.",
+   "ar": "It is no fault in heritage that it is old; the fault is to read it with an eye that sees only the past. (لا يعيبُ ... أنْ; وإنّما يعيبه أنْ; بعينٍ لا ترى)",
+   "bytes": 60141
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "ar-c2-day02-s09",
+   "en": "الحَدَاثَةُ الحَقِيقِيَّةُ، فِي جَوْهَرِهَا، لَيْسَتْ رَفْضَ مَا كَانَ، بَلْ سُؤَالٌ عَنْ سَبَبِ بَقَائِهِ.",
+   "ar": "Real modernity, in its essence, is not a rejection of what was; it is a question about why it survived. (في جوهرها, a parenthetical phrase; ليست رفضَ; بل سؤالٌ عن)",
+   "bytes": 57645
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "ar-c2-day02-s10",
+   "en": "وَمَا أَشَدَّ أَنْ تَرَى أُمَّةً تُقَلِّدُ الغَرْبَ فِي أَدَوَاتِهِ وَتُهْمِلُ سُؤَالَهُ، وَهُوَ أَهَمُّ مَا فِيهِ.",
+   "ar": "How hard it is to see a nation imitating the West in its tools and neglecting its question, which is the most important thing it has. (ما أشدّ, the exclamatory ما; أنْ ترى ... وتُهملَ; وهو أهمُّ ما فيه)",
+   "bytes": 61869
+  }
+ ]
+}

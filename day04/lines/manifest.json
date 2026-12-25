@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ar-c2-day04-s01",
+   "en": "لَا تُبْنَى السِّيَاسَةُ عَلَى الأَخْلَاقِ وَحْدَهَا، وَلَكِنَّهَا لَا تَقُومُ بِلَاهَا، وَهَذَا مَا يَعْرِفُهُ مَنْ جَرَّبَ الحُكْمَ.",
+   "ar": "Politics is not built on ethics alone, but it does not stand without them, and that is what anyone who has tried governing knows. (لا ... ولكنّ; بلاها; ما يعرفه من جرّب)",
+   "bytes": 68781
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ar-c2-day04-s02",
+   "en": "إِنَّ الَّذِي يَعِدُ بِمَا لَا يَسْتَطِيعُ لَا يَكْذِبُ مَرَّةً وَاحِدَةً، بَلْ يَكْذِبُ كُلَّ يَوْمٍ يُؤَجِّلُ فِيهِ وَعْدَهُ.",
+   "ar": "The one who promises what he cannot deliver does not lie once; he lies every day he postpones his promise. (إنّ الذي; يعِدُ بما; لا يكذبْ مرةً واحدةً; بل يكذبُ كلَّ يومٍ يؤجّل فيه)",
+   "bytes": 70125
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ar-c2-day04-s03",
+   "en": "أَلَيْسَ مِنَ العَجِيبِ أَنَّنَا نُحَاسِبُ التَّاجِرَ عَلَى غِشِّ لِتَرَةٍ وَنُسَامِحُ السِّيَاسِيَّ عَلَى غِشِّ أُمَّةٍ؟",
+   "ar": "Is it not strange that we hold a trader to account for cheating over a litre and forgive a politician for cheating a whole nation? (أليس من العجيب أنْ; نحاسب / نسامح; على غشّ)",
+   "bytes": 67629
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ar-c2-day04-s04",
+   "en": "رُبَّ قَرَارٍ صَحِيحٍ اُتَّخِذَ لِسَبَبٍ خَاطِئٍ، وَرُبَّ قَرَارٍ خَاطِئٍ دُفِعَ عَنْهُ بِأَنَّهُ كَانَ وَحِيدَ المُمْكِنِ.",
+   "ar": "Many a right decision has been taken for a wrong reason, and many a wrong decision defended on the ground that it was the only option. (رُبَّ twice; اُتُّخذَ passive; دُفعَ عنه passive; وحيدَ الممكنِ)",
+   "bytes": 69549
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ar-c2-day04-s05",
+   "en": "بَيْدَ أَنَّ السِّيَاسَةَ لَا تَعْمَلُ بِالنِّيَّاتِ، وَإِنَّمَا بِالنَّتَائِجِ، وَهَذَا مَا يَجْعَلُ الحُكْمَ عَلَيْهَا بِالمِيزَانِ الأَخْلَاقِيِّ صَعْبًا.",
+   "ar": "Yet politics does not work by intentions but by results, and that is what makes judging it on an ethical scale hard. (بيد أنّ; لا تعمل بالنيّات; وإنّما بالنتائج; ما يجعل + الحكمَ صعبًا)",
+   "bytes": 73005
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ar-c2-day04-s06",
+   "en": "مَنْ قَالَ إِنَّ الأَخْلَاقَ رَفَاهِيَةٌ لَا يَحْتَمِلُهَا الوَاقِعُ فَقَدْ نَسِيَ أَنَّ الوَاقِعَ نَفْسَهُ لَا يَصِيرُ وَاقِعًا إِلَّا بِأَخْلَاقٍ.",
+   "ar": "Whoever says ethics are a luxury the real world cannot afford has forgotten that the real world itself does not hold together without ethics. (من قال إنّ; لا يحتملها; فقد نسيَ أنّ; الواقعَ نفسَه; إلا بأخلاقٍ)",
+   "bytes": 73581
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ar-c2-day04-s07",
+   "en": "لَوْ كَانَتِ السِّيَاسَةُ مَيْدَانًا لِلْأَخْلَاقِ لَاخْتَلَفَ تَارِيخُنَا، وَلَكِنَّهَا مَيْدَانٌ لِلْمَصَالِحِ، وَالْأَخْلَاقُ فِيهَا زِينَةٌ تُعَلَّقُ عَلَى الأَبْوَابِ.",
+   "ar": "If politics were a field for ethics our history would be different; but it is a field for interests, and ethics in it are decoration hung on doors. (لو + كان with لَـ + past; ميدانٌ للـ; تُعلَّق passive)",
+   "bytes": 87405
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ar-c2-day04-s08",
+   "en": "إِنَّمَا يَصْدُقُ الوَعْدُ إِذَا كَانَ صَاحِبُهُ قَادِرًا عَلَى نَقْضِهِ، وَمَا يُوعَدُ بِهِ العَاجِزُ لَيْسَ وَعْدًا بَلْ تَمْنِيَةً.",
+   "ar": "A promise is true only when the one who makes it could break it; what the powerless are promised is not a promise but a wish. (إنّما; إذا كان; قادرًا على نقضه; ما يُوعد به العاجزُ, passive; تمنيةً)",
+   "bytes": 73581
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ar-c2-day04-s09",
+   "en": "وَمَا أَكْثَرَ مَنْ يَتَحَدَّثُ عَنِ العَدْلِ وَهُوَ لَا يَحْتَمِلُ أَنْ يُعَامَلَ بِهِ، وَهَذِهِ هِيَ المِحَكُّ الحَقِيقِيُّ لِكُلِّ خُطْبَةٍ.",
+   "ar": "How many there are who speak of justice and cannot bear to be treated by it, and that is the real test of every speech. (ما أكثرَ, exclamatory; من يتحدّث; وهو لا يحتمل, hāl; أنْ يُعامَلَ, passive)",
+   "bytes": 78381
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ar-c2-day04-s10",
+   "en": "الحَقِيقَةُ أَنَّ الأُمَمَ لَا تُصْلِحُ سِيَاسَتَهَا بِأَنْ تُبْدِلَ وُجُوهَ الحُكَّامِ، وَإِنَّمَا بِأَنْ تُغَيِّرَ مَا تَقْبَلُهُ مِنْهُمْ.",
+   "ar": "The truth is that nations do not mend their politics by changing the faces of rulers but by changing what they accept from them. (الحقيقة أنّ; لا تصلح بـ; بأنْ تبدلَ; وإنّما; ما تقبله منهم)",
+   "bytes": 77229
+  }
+ ]
+}
