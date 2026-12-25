@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 18,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ar-c2-day18-s01",
+   "en": "لَا يَدُومُ فَرَحٌ وَلَا يَدُومُ حُزْنٌ، وَإِنَّمَا يَدُومُ الإِنْسَانُ مُتَقَلِّبًا بَيْنَهُمَا كَأَنَّهُ لَمْ يُخْلَقْ لِحَالٍ وَاحِدَةٍ.",
+   "ar": "Neither joy nor grief lasts; what lasts is a person turning between them as though he were not made for a single state. (لا يدوم ... ولا; وإنّما يدوم; متقلّبًا, hāl; كأنّه; لِحالٍ واحدةٍ)",
+   "bytes": 77421
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ar-c2-day18-s02",
+   "en": "أَلَمْ تَرَ أَنَّ الحُزْنَ يُعَلِّمُ مَا لَا يُعَلِّمُهُ الفَرَحُ، وَأَنَّ مَنْ لَمْ يَحْزَنْ قَطُّ لَا يَعْرِفُ كَيْفَ يُوَاسِي مَنْ يَحْزَنُ؟",
+   "ar": "Do you not see that grief teaches what joy does not, and that whoever has never grieved does not know how to console the grieving? (ألم ترَ; ما لا يعلّمه الفرحُ; من لم يحزنْ قطّ; كيف يُواسي)",
+   "bytes": 69549
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ar-c2-day18-s03",
+   "en": "إِنَّمَا يَخَافُ النَّاسُ الحُزْنَ لِأَنَّهُ يَطُولُ، وَالفَرَحَ لِأَنَّهُ يَقْصُرُ، وَكِلَاهُمَا خَوْفٌ مِنْ نَفْسِ الشَّيْءِ: أَنْ لَا يَبْقَى.",
+   "ar": "People fear grief because it lasts and joy because it passes, and both are fear of the same thing: that it will not remain. (إنّما; لأنّه يطول / لأنه يقصر; كلاهما خوفٌ; أنْ لا يبقى)",
+   "bytes": 83565
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ar-c2-day18-s04",
+   "en": "رُبَّ دَمْعَةٍ خَفَّفَتْ مَا لَا تُخَفِّفُهُ سَنَةٌ مِنَ الكَلَامِ، وَرُبَّ ضَحِكَةٍ غَطَّتْ جُرْحًا لَمْ يَلْتَئِمْ بَعْدُ.",
+   "ar": "Many a tear has lightened what a year of talk could not, and many a laugh has covered a wound that has not yet healed. (رُبَّ twice; ما لا تُخفّفه سنةٌ; لم يلتئمْ بعدُ)",
+   "bytes": 70125
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ar-c2-day18-s05",
+   "en": "بَيْدَ أَنَّ الحُزْنَ الَّذِي يُعْلَنُ أَخَفُّ مِنَ الحُزْنِ الَّذِي يُخْفَى، فَالأَوَّلُ يَجِدُ مَنْ يَحْمِلُ مَعَهُ، وَالثَّانِي يَحْمِلُ صَاحِبَهُ وَحْدَهُ.",
+   "ar": "Yet grief declared is lighter than grief hidden: the first finds someone to carry it with, the second carries its owner alone. (بيد أنّ; الذي يُعلن / الذي يُخفى, passive; أخفُّ من; من يحمل معه; يحمل صاحبَه وحدَه)",
+   "bytes": 82221
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ar-c2-day18-s06",
+   "en": "لَا سِيَّمَا أَنَّ النَّاسَ يَتَعَلَّمُونَ مِنْ حُزْنِهِمْ أَكْثَرَ مِمَّا يَتَعَلَّمُونَ مِنْ فَرَحِهِمْ، لِأَنَّ الفَرَحَ يُطْمِئِنُّ وَالحُزْنَ يَسْأَلُ.",
+   "ar": "Especially since people learn more from their grief than from their joy, because joy reassures while grief asks. (لا سيّما أنّ; أكثر مما; لأنّ; يطمئنّ ... يسألُ)",
+   "bytes": 80685
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ar-c2-day18-s07",
+   "en": "كَأَنَّ الفَرَحَ زَائِرٌ لَا يَعْرِفُ الطَّرِيقَ إِلَى البَابِ، وَكَأَنَّ الحُزْنَ جَارٌ سَكَنَ وَلَمْ يَدْفَعْ إِيجَارًا.",
+   "ar": "It is as if joy were a visitor who does not know the way to the door, and grief a neighbour who moved in and pays no rent. (كأنّ twice; لا يعرف; سكنَ ولم يدفعْ)",
+   "bytes": 68589
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ar-c2-day18-s08",
+   "en": "وَمَا أَصْعَبَ أَنْ تَحْمِلَ فَرَحًا لَا يَجِدُ مَنْ يُشَارِكُهُ، فَالفَرَحُ الَّذِي لَا يُقَالُ يَتَحَوَّلُ إِلَى ثِقَلٍ فِي الصَّدْرِ.",
+   "ar": "How hard it is to carry a joy that finds no one to share it: joy that cannot be spoken turns into a weight in the chest. (ما أصعبَ; أنْ تحملَ; لا يجد من يشاركُه; الذي لا يُقالُ, passive; ثِقَلٍ)",
+   "bytes": 74541
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ar-c2-day18-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ كَيْفَ نَهْرُبُ مِنَ الحُزْنِ، وَإِنَّمَا كَيْفَ نَجْعَلُهُ يَمُرُّ دُونَ أَنْ يَأْخُذَ مَعَهُ كُلَّ شَيْءٍ، فَالحُزْنُ لَازِمٌ وَالاِسْتِسْلَامُ لَهُ لَيْسَ كَذَلِكَ.",
+   "ar": "The question is not how we escape grief but how we let it pass without its taking everything with it: grief is necessary, submission to it is not. (إنّ; ليس كيف ... وإنّما كيف; دون أنْ يأخذَ; لازمٌ ... ليس كذلك)",
+   "bytes": 112749
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ar-c2-day18-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ مَنْ لَمْ يَعْرِفِ الحُزْنَ لَا يَعْرِفُ الفَرَحَ، فَالإِنْسَانُ لَا يَقِيسُ الشَّيْءَ إِلَّا بِضِدِّهِ، وَمَنْ لَمْ يَجْرَبِ البَرْدَ لَا يَشْعُرْ بِالدِّفْءِ.",
+   "ar": "The truth is that whoever has not known grief does not know joy: a person measures a thing only by its opposite, and whoever has not felt cold does not feel warmth. (الحقيقة أنّ; من لم يعرفِ; لا يقيس ... إلا بضدّه; من لم يجرّبِ البردَ لا يشعرْ)",
+   "bytes": 93165
+  }
+ ]
+}
