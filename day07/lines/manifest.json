@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "ar-c2-day07-s01",
+   "en": "لَقَدْ خَشِيَتِ السُّلْطَةُ الشَّاعِرَ أَكْثَرَ مِمَّا خَشِيَتِ الجُنْدَ، لِأَنَّ الجُنْدَ يَحْمِلُونَ سِلَاحًا يُرَى، وَالشَّاعِرَ يَحْمِلُ مَا لَا يُرَى.",
+   "ar": "Power has feared the poet more than it feared the soldier, because soldiers carry a weapon that is seen while the poet carries what is not seen. (لقد + past; أكثر مما; لأنّ; ما لا يُرى, passive)",
+   "bytes": 82989
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "ar-c2-day07-s02",
+   "en": "رُبَّ بَيْتٍ مِنَ الشِّعْرِ أَسْقَطَ حَاكِمًا، وَرُبَّ خُطْبَةٍ أَطَالَتْ عُمْرَ آخَرَ عِشْرِينَ سَنَةً، وَكِلَاهُمَا كَانَ كَلِمَةً.",
+   "ar": "Many a line of verse has toppled a ruler, and many a speech has added twenty years to another's reign, and both were only a word. (رُبَّ twice; أسقطَ / أطالَ; كلاهما كان كلمةً)",
+   "bytes": 82029
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "ar-c2-day07-s03",
+   "en": "أَلَيْسَ مِنْ سُخْرِيَةِ الأَيَّامِ أَنَّ الأَدِيبَ الَّذِي حَارَبَهُ الحَاكِمُ صَارَ ذِكْرَى الحَاكِمِ نَفْسِهِ بَعْدَ قُرُونٍ؟",
+   "ar": "Is it not one of the ironies of time that the writer a ruler fought became that ruler's own memorial centuries later? (أليس من سخريّة الأيام أنْ; الذي حاربه الحاكمُ; الحاكمِ نفسِه)",
+   "bytes": 61101
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "ar-c2-day07-s04",
+   "en": "إِنَّمَا تَخْشَى السُّلْطَةُ الأَدَبَ لِأَنَّهُ يَقُولُ بِصَوْتٍ وَاحِدٍ مَا يَقُولُهُ أَلْفُ إِنْسَانٍ فِي نُفُوسِهِمْ وَلَا يَجِدُونَ لَهُ لِسَانًا.",
+   "ar": "Power fears literature because it says in one voice what a thousand people say within themselves and find no tongue for. (إنّما; لأنّه; ما يقوله; ولا يجدون له لسانًا)",
+   "bytes": 78765
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "ar-c2-day07-s05",
+   "en": "بَيْدَ أَنَّ الأَدِيبَ الَّذِي يَكْتُبُ لِيُغْضِبَ السُّلْطَةَ لَا يَخْدِمُ إِلَّا السُّلْطَةَ، فَإِنَّهُ يَجْعَلُهَا مَوْضُوعَهُ الأَوَّلَ وَمِعْيَارَ صِدْقِهِ.",
+   "ar": "Yet the writer who writes in order to anger power serves only power, for he makes it his first subject and the measure of his truthfulness. (بيد أنّ; لِيُغضبَ, purpose; لا يخدم إلا; يجعلها + two objects)",
+   "bytes": 74349
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "ar-c2-day07-s06",
+   "en": "مَنْ كَتَبَ لِقَارِئٍ وَاحِدٍ يَعْرِفُهُ بِاسْمِهِ كَتَبَ لِأَلْفٍ، وَمَنْ كَتَبَ لِلْجَمِيعِ لَمْ يَكْتُبْ لِأَحَدٍ.",
+   "ar": "Whoever writes for one reader he knows by name has written for a thousand, and whoever writes for everyone has written for no one. (من كتب; لِقارئٍ واحدٍ يعرفه باسمه; لأحدٍ)",
+   "bytes": 66669
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "ar-c2-day07-s07",
+   "en": "لَا تُصَادَرُ الكُتُبُ لِأَنَّهَا خَطِيرَةٌ فِي نَفْسِهَا، وَإِنَّمَا لِأَنَّهَا تَجِدُ قُرَّاءً، وَلَوْ لَمْ تَجِدْ لَمَا اِحْتَاجَتِ السُّلْطَةُ أَنْ تُعِيرَهَا انْتِبَاهًا.",
+   "ar": "Books are not banned because they are dangerous in themselves but because they find readers; had they not, power would not have needed to notice them. (لا تُصادر passive; لأنّها; ولو لم تجدْ; لما احتاجت; أنْ تُعيرَها)",
+   "bytes": 87405
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "ar-c2-day07-s08",
+   "en": "وَمَا أَعْجَبَ أَنْ تُقَاضِيَ السُّلْطَةُ كِتَابًا فِي مَحْكَمَةٍ، فَهِيَ بِذَلِكَ تَشْهَدُ أَنَّ الكَلِمَةَ أَقْوَى مِنَ الحُكْمِ الَّذِي تَحْمِلُهُ.",
+   "ar": "How strange it is for power to try a book in court: in doing so it testifies that the word is stronger than the rule it carries. (ما أعجبَ, exclamatory; أنْ تقاضيَ; فهي بذلك تشهد; أقوى من)",
+   "bytes": 74349
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "ar-c2-day07-s09",
+   "en": "إِنَّ الأَدَبَ لَا يُطِيعُ وَلَا يَتَمَرَّدُ بِالضَّرُورَةِ، وَإِنَّمَا يَسْأَلُ، وَالسُّؤَالُ أَخْطَرُ مِنَ الرَّفْضِ لِأَنَّهُ يَبْقَى فِي الذِّهْنِ بَعْدَ أَنْ يَنْسَى النَّاسُ مَنِ الرَّافِضُ.",
+   "ar": "Literature neither obeys nor necessarily rebels; it asks, and a question is more dangerous than a refusal because it stays in the mind after people forget who refused. (لا يطيع ولا يتمرّد; وإنّما يسأل; أخطرُ من; بعد أنْ ينسى; من الرافضُ)",
+   "bytes": 97005
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "ar-c2-day07-s10",
+   "en": "وَأَخِيرًا، فَإِنَّ أَصْدَقَ تَارِيخٍ لِأُمَّةٍ لَيْسَ مَا كَتَبَتْهُ دَوَاوِينُهَا، بَلْ مَا تَرَكَتْهُ كُتُبُهَا الَّتِي أَرَادَتْ أَنْ تَنْسَاهَا.",
+   "ar": "And finally, the truest history of a nation is not what its registers wrote but what its books left behind, the books it wished to forget. (فإنّ; ما كتبته دواوينها; ما تركته كتبها التي أرادت أنْ تنساها)",
+   "bytes": 74925
+  }
+ ]
+}
