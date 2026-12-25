@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "ar-c2-day17-s01",
+   "en": "لَقَدْ أَصْبَحَ الإِنْسَانُ قَادِرًا عَلَى أَنْ يَخْتَارَ صِفَاتِ أَبْنَائِهِ، وَهَذَا لَيْسَ اِنْتِصَارًا عَلَى الطَّبِيعَةِ، وَإِنَّمَا سُؤَالٌ جَدِيدٌ لَمْ نَتَعَلَّمْ بَعْدُ كَيْفَ نَحْمِلُهُ.",
+   "ar": "Man has become able to choose the traits of his children, and that is not a victory over nature but a new question we have not yet learned to carry. (لقد + past; قادرًا على أنْ يختارَ; ليس انتصارًا; وإنّما سؤالٌ; كيف نحملُه)",
+   "bytes": 120429
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "ar-c2-day17-s02",
+   "en": "أَلَا يَسْأَلُ مَنْ يُرِيدُ أَنْ يَصْنَعَ إِنْسَانًا أَفْضَلَ: أَفْضَلُ بِمِقْيَاسِ مَنْ، وَمَنْ يَضَعُ المِقْيَاسَ؟",
+   "ar": "Does the one who wants to make a better human being never ask: better by whose measure, and who sets the measure? (ألا يسألُ; من يريد; أفضلَ; بمقياسِ من; من يضعُ)",
+   "bytes": 66669
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "ar-c2-day17-s03",
+   "en": "إِنَّمَا يَصِيرُ الاِخْتِيَارُ خَطَرًا حِينَ يَكُونُ لِأَحَدٍ أَنْ يَخْتَارَ لِغَيْرِهِ، وَأَخْطَرُ مِنْهُ أَنْ يَكُونَ لَهُ أَنْ يَخْتَارَ مَنْ سَيُولَدُ أَصْلًا.",
+   "ar": "Choice becomes dangerous when one party chooses for another, and more dangerous still when he chooses who shall be born at all. (إنّما; حين يكون لأحدٍ أنْ يختارَ; أخطَرُ منه أنْ يكونَ له; من سيُولدُ, passive)",
+   "bytes": 84909
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "ar-c2-day17-s04",
+   "en": "رُبَّ قُدْرَةٍ عِلْمِيَّةٍ سَبَقَتْ سُؤَالَهَا الأَخْلَاقِيَّ بِعَشَرَاتِ السِّنِينِ، وَالنَّاسُ يَسْتَعْمِلُونَهَا وَهُمْ لَا يَعْرِفُونَ مَا يَفْعَلُونَ بِأَنْفُسِهِمْ.",
+   "ar": "Many a scientific capacity has outrun its ethical question by decades, and people use it without knowing what they are doing to themselves. (رُبَّ; سبقتْ سؤالَها; وهم لا يعرفون, hāl; ما يفعلون بأنفسهم)",
+   "bytes": 78765
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "ar-c2-day17-s05",
+   "en": "بَيْدَ أَنَّ رَفْضَ العِلْمِ جُمْلَةً لَيْسَ أَخْلَاقًا، وَإِنَّمَا جُبْنٌ، فَالمَشْكِلَةُ لَيْسَتْ فِي المَعْرِفَةِ بَلْ فِيمَنْ يَحْمِلُهَا وَكَيْفَ يَسْتَعْمِلُهَا.",
+   "ar": "Yet rejecting science wholesale is not ethics but cowardice: the problem is not in knowledge but in who carries it and how he uses it. (بيد أنّ; ليس أخلاقًا; وإنّما جبنٌ; ليست في ... بل في; كيف يستعملها)",
+   "bytes": 76845
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "ar-c2-day17-s06",
+   "en": "لَا سِيَّمَا أَنَّ الَّذِي يَرْفُضُ مَعْرِفَةً خَوْفًا مِنْ سُوءِ اسْتِعْمَالِهَا لَا يَمْلِكُ ضَمَانًا أَنَّ غَيْرَهُ سَيَرْفُضُهَا، فَيَبْقَى فِي مَوْقِعٍ أَضْعَفَ.",
+   "ar": "Especially since whoever refuses knowledge for fear of its misuse has no guarantee that others will refuse it, and so is left in the weaker position. (لا سيّما أنّ; الذي يرفض; خوفًا, maf'ul li-ajlihi; أنْ غيرَه سيرفضُها; أضعفَ)",
+   "bytes": 77229
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "ar-c2-day17-s07",
+   "en": "كَأَنَّ العِلْمَ مِرْآةٌ تُرِي الإِنْسَانَ حَجْمَهُ الحَقِيقِيَّ، وَمَنْ لَمْ يَحْتَمِلْ مَا رَأَى فِيهَا كَسَرَهَا وَاِتَّهَمَهَا.",
+   "ar": "It is as if science were a mirror showing a person his true size, and whoever cannot bear what he sees in it breaks it and blames it. (كأنّ; تُري; حجمَه الحقيقيَّ; ما رأى فيها; كسرَها واتّهمها)",
+   "bytes": 64365
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "ar-c2-day17-s08",
+   "en": "وَمَا أَخْطَرَ أَنْ يَصِيرَ العَالِمُ مُوَظَّفًا عِنْدَ مَنْ يَدْفَعُ، فَحِينَئِذٍ لَا يَسْأَلُ إِلَّا عَمَّا يُرْضِي دَافِعَهُ، وَتَبْقَى الأَسْئِلَةُ الكَبِيرَةُ بِلَا أَحَدٍ.",
+   "ar": "How dangerous it is when the scientist becomes an employee of whoever pays: then he asks only what pleases his payer, and the great questions are left with no one. (ما أخطرَ; أنْ يصيرَ; عند من يدفع; عمّا يُرضي, passive; بلا أحدٍ)",
+   "bytes": 99309
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "ar-c2-day17-s09",
+   "en": "إِنَّ السُّؤَالَ الَّذِي لَا يَسْأَلُهُ أَحَدٌ لَيْسَ سُؤَالًا مَنْسِيًّا، وَإِنَّمَا سُؤَالٌ مُؤَجَّلٌ، وَالمُؤَجَّلُ لَا يَبْطُلُ بَلْ يَعُودُ بِثَمَنٍ أَغْلَى.",
+   "ar": "A question no one asks is not a forgotten question but a postponed one, and what is postponed does not lapse; it returns at a dearer price. (إنّ; الذي لا يسأله أحدٌ; ليس سؤالًا منسيًّا; وإنّما سؤالٌ مؤجَّلٌ; بثمنٍ أغلى)",
+   "bytes": 99885
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "ar-c2-day17-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ العِلْمَ لَا يَصْنَعُ الأَخْلَاقَ، وَلَكِنَّهُ يَكْشِفُهَا، فَمَنْ كَانَ فِيهِ خَيْرٌ زَادَهُ العِلْمُ خَيْرًا، وَمَنْ كَانَ فِيهِ شَرٌّ زَادَهُ سِلَاحًا.",
+   "ar": "The truth is that science does not make ethics but uncovers them: whoever has good in him, knowledge increases it, and whoever has evil in him, knowledge gives him a weapon. (الحقيقة أنّ; لا يصنع ... ولكنّه يكشفها; من كان فيه خيرٌ زادَه; زادَه سلاحًا, two objects)",
+   "bytes": 97389
+  }
+ ]
+}
