@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ar-c2-day19-s01",
+   "en": "لَقَدْ هَدَمَتْ مُدُنُنَا بُيُوتًا كَثِيرَةً بِاسْمِ التَّجْدِيدِ، وَلَمْ تَعْلَمْ أَنَّ فِي كُلِّ بَيْتٍ ذَاكِرَةً لَا تَنْتَقِلُ إِلَى شَقَّةٍ جَدِيدَةٍ.",
+   "ar": "Our cities have demolished many houses in the name of renewal, not knowing that in each house was a memory that does not move to a new flat. (لقد + past; باسم التجديدِ; لم تعلمْ أنّ; في كلّ بيتٍ ذاكرةً; لا تنتقلُ)",
+   "bytes": 81261
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ar-c2-day19-s02",
+   "en": "أَلَا يَشْعُرُ مَنْ يَبْنِي بُرْجًا مَكَانَ حَيٍّ قَدِيمٍ أَنَّهُ يُزِيلُ شَيْئًا لَا يُمْكِنُ أَنْ يُبْنَى بَعْدَهُ؟",
+   "ar": "Does the one who builds a tower in place of an old quarter not feel that he is removing something that cannot be built afterwards? (ألا يشعرُ; من يبني; مكانَ حيٍّ; شيئًا لا يمكن أنْ يُبنى, passive)",
+   "bytes": 61101
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ar-c2-day19-s03",
+   "en": "إِنَّمَا تَحْتَفِظُ المَدِينَةُ بِشَخْصِيَّتِهَا حِينَ تَحْتَفِظُ بِأَسْمَاءِ شَوَارِعِهَا وَأَشْجَارِهَا وَمَقَاهِيهَا، لَا بِأَبْرَاجِهَا الزُّجَاجِيَّةِ.",
+   "ar": "A city keeps its character when it keeps the names of its streets, its trees and its cafés, not when it keeps its glass towers. (إنّما; حين تحتفظ بـ; لا بأبراجها)",
+   "bytes": 76269
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ar-c2-day19-s04",
+   "en": "رُبَّ زَاوِيَةٍ صَغِيرَةٍ فِي مَقْهًى قَدِيمٍ حَفِظَتْ لِلنَّاسِ أَكْثَرَ مِمَّا حَفِظَتْهُ لَهُمْ قَاعَةُ مَحَاضَرَاتٍ كَبِيرَةٌ.",
+   "ar": "Many a small corner in an old café has preserved more for people than a large lecture hall ever did. (رُبَّ; حفظتْ ... أكثرَ مما; ما حفظتْه لهم)",
+   "bytes": 67245
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ar-c2-day19-s05",
+   "en": "بَيْدَ أَنَّ الحَنِينَ إِلَى المَاضِي لَيْسَ حَلًّا، وَإِنَّمَا هُوَ تَشْخِيصٌ لِمَا نَخْسَرُهُ، وَمَنْ لَمْ يَعْرِفْ مَا يَخْسَرُ لَا يَعْرِفْ مَا يَجِبُ أَنْ يُدَافِعَ عَنْهُ.",
+   "ar": "Yet longing for the past is not a solution but a diagnosis of what we are losing, and whoever does not know what he is losing does not know what he must defend. (بيد أنّ; ليس حلًّا; وإنّما هو تشخيصٌ; ما نخسره; ما يجبُ أنْ يدافعَ عنه)",
+   "bytes": 91245
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ar-c2-day19-s06",
+   "en": "لَا سِيَّمَا أَنَّ الأَحْيَاءَ القَدِيمَةَ كَانَتْ تُقَامُ عَلَى عَلَاقَاتٍ بَيْنَ النَّاسِ، وَالأَحْيَاءَ الجَدِيدَةَ تُقَامُ عَلَى عَلَاقَاتٍ بَيْنَ السَّيَّارَاتِ.",
+   "ar": "Especially since old quarters were built on relations between people while new ones are built on relations between cars. (لا سيّما أنّ; كانت تُقامُ, passive; تُقامُ, passive; بين ... بين)",
+   "bytes": 77229
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ar-c2-day19-s07",
+   "en": "كَأَنَّ المَدِينَةَ تَنْسَى أَنَّ الشَّارِعَ لَيْسَ مَسَافَةً تُقْطَعُ، وَإِنَّمَا مَكَانٌ يُلْتَقَى فِيهِ، فَحِينَ يُوَسَّعُ لِلسَّيَّارَاتِ يَضِيقُ عَلَى النَّاسِ.",
+   "ar": "It is as if the city forgot that a street is not a distance to be crossed but a place to meet, so when it is widened for cars it narrows for people. (كأنّ; ليس مسافةً; وإنّما مكانٌ; حين يُوسَّعُ, passive; يضيقُ)",
+   "bytes": 94509
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ar-c2-day19-s08",
+   "en": "وَمَا أَغْفَلَ مَنْ يَقِيسُ تَقَدُّمَ مَدِينَةٍ بِعَدَدِ مَا فِيهَا مِنْ طَابَقَاتٍ، وَلَا يَسْأَلُ كَمْ إِنْسَانًا فِيهَا يَعْرِفُ جَارَهُ بِاسْمِهِ؟",
+   "ar": "How heedless is the one who measures a city's progress by the number of its floors and never asks how many people in it know their neighbour by name. (ما أغفلَ; من يقيس; بعددِ ما فيها; كم الخبرية; من إنسانًا)",
+   "bytes": 81069
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ar-c2-day19-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ كَيْفَ نُوَسِّعُ المُدُنَ، وَإِنَّمَا كَيْفَ نُبْقِي فِيهَا مَا يَجْعَلُ الإِنْسَانَ يَشْعُرُ أَنَّهُ فِي مَكَانٍ لَهُ، لَا فِي مَكَانٍ يَمُرُّ بِهِ.",
+   "ar": "The question is not how we widen our cities but how we keep in them what makes a person feel he is in a place that is his, not a place he is passing through. (إنّ; ليس كيف ... وإنّما كيف; ما يجعل + الإنسانَ يشعرُ; مكانٍ له)",
+   "bytes": 83181
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ar-c2-day19-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الذَّاكِرَةَ لَا تُحْفَظُ فِي الأَحْجَارِ وَحْدَهَا، فَلَوْ كَانَ الحَجَرُ يَكْفِي لَحَفِظَتِ المَدَائِنُ المَهْجُورَةُ كُلَّ شَيْءٍ، وَهِيَ لَا تَحْفَظُ إِلَّا الصَّمْتَ.",
+   "ar": "The truth is that memory is not kept in stones alone: if stone sufficed, abandoned cities would keep everything, and they keep nothing but silence. (الحقيقة أنّ; لا تُحفظ passive; لو كان ... لحفظت; لا تحفظ إلا)",
+   "bytes": 85101
+  }
+ ]
+}
