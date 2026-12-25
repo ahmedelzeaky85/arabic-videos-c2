@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ar-c2-day08-s01",
+   "en": "صَارَتِ الثَّقَافَةُ سِلْعَةً تُبَاعُ وَتُشْتَرَى، وَهَذَا لَيْسَ عَيْبًا فِي نَفْسِهِ، وَإِنَّمَا العَيْبُ أَنْ يُكْتَبَ مَا يُبَاعُ لَا مَا يُقَالُ.",
+   "ar": "Culture has become a commodity bought and sold, and that is no fault in itself; the fault is that what sells gets written instead of what needs saying. (صارت + predicate; تُباع وتُشترى passive; ليس عيبًا; وإنّما العيبُ أنْ يُكتبَ ما يُباعُ, passive)",
+   "bytes": 81069
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ar-c2-day08-s02",
+   "en": "لَا سِيَّمَا أَنَّ الخَوَارِزْمِيَّاتِ تَعْرِفُ مَا نُحِبُّهُ قَبْلَ أَنْ نَعْرِفَهُ، فَتُقَدِّمُ لَنَا مَا يُشْبِهُنَا وَنَحْنُ نَظُنُّ أَنَّنَا اِخْتَرْنَاهُ.",
+   "ar": "Especially since the algorithms know what we like before we know it, and hand us what resembles us while we think we chose it. (لا سيّما أنّ; ما نحبّه; قبل أنْ نعرفه; ما يُشبهنا; ونحن نظنّ hāl)",
+   "bytes": 70509
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ar-c2-day08-s03",
+   "en": "أَلَمْ يَلْحَظْ أَحَدٌ أَنَّ الإِنْسَانَ الَّذِي يَسْتَهْلِكُ مِئَتَيْ سَاعَةٍ مِنَ المَسْمُوعِ فِي الشَّهْرِ لَا يَتَذَكَّرُ مِنْهَا عَشْرَ دَقَائِقَ بَعْدَ أُسْبُوعٍ؟",
+   "ar": "Has no one noticed that a person who consumes two hundred hours of audio a month remembers ten minutes of it a week later? (ألم يلحظْ; الذي يستهلك; لا يتذكّر منها)",
+   "bytes": 80109
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ar-c2-day08-s04",
+   "en": "إِنَّمَا تُصْنَعُ الثَّقَافَةُ الجَمَاهِيرِيَّةُ لِتُنْهِيَ الحَدِيثَ لَا لِتَبْدَأَهُ، فَهِيَ تُقَدِّمُ رَأْيًا جَاهِزًا يُرِيحُ صَاحِبَهُ مِنْ عَنَاءِ التَّفْكِيرِ.",
+   "ar": "Popular culture is made to end conversation, not to start it: it hands over a ready opinion that spares its owner the labour of thinking. (إنّما; لِتُنهيَ / لِتبدأَ, purpose; رأيًا جاهزًا; يُريح صاحبَه من عناءِ)",
+   "bytes": 82605
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ar-c2-day08-s05",
+   "en": "رُبَّ عَمَلٍ فَنِّيٍّ عَظِيمٍ لَمْ يَجِدْ فِي زَمَنِهِ إِلَّا قِلَّةً، ثُمَّ صَارَ بَعْدَ قَرْنٍ هُوَ المِيزَانَ الَّذِي تُقَاسُ بِهِ الأَعْمَالُ.",
+   "ar": "Many a great work of art found only a few in its own time, then a century later became the measure by which works are judged. (رُبَّ; لم يجدْ ... إلا قلةً; صار ... هو الميزانَ; تُقاس passive)",
+   "bytes": 81261
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ar-c2-day08-s06",
+   "en": "بَيْدَ أَنَّ الحُكْمَ عَلَى الذَّوْقِ العَامِّ بِالسُّخْفِ حُكْمٌ سَهْلٌ، وَالحُكْمُ الأَصْعَبُ أَنْ نَسْأَلَ: مَنْ صَنَعَ هَذَا الذَّوْقَ، وَلِمَاذَا فِي هَذَا الوَقْتِ؟",
+   "ar": "Yet to dismiss public taste as frivolous is an easy judgement; the harder one is to ask who made that taste, and why at this time. (بيد أنّ; الحكمُ على ... حكمٌ سهلٌ; الحكمُ الأصعبُ أنْ; من صنع; لماذا)",
+   "bytes": 90285
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ar-c2-day08-s07",
+   "en": "إِنَّ السُّوقَ لَا تُفْسِدُ الفَنَّ، وَإِنَّمَا تَخْتَارُ مِنْهُ مَا يَخْدِمُهَا، وَالفَنُّ الَّذِي لَا يَخْدِمُ السُّوقَ لَا يَخْتَفِي، وَإِنَّمَا يَبْقَى فِي مَكَانٍ ضَيِّقٍ حَتَّى يَجِدَهُ أَحَدٌ.",
+   "ar": "The market does not corrupt art; it picks from it what serves it, and the art that does not serve the market does not vanish but waits in a narrow place until someone finds it. (لا تفسد ... وإنّما تختار; ما يخدمها; لا يختفي ... وإنّما يبقى; حتى يجدَه)",
+   "bytes": 111789
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ar-c2-day08-s08",
+   "en": "كَأَنَّ الأُمَمَ تَظُنُّ أَنَّ كَثْرَةَ الإِنْتَاجِ الثَّقَافِيِّ دَلِيلُ حَيَوِيَّةٍ، وَهِيَ فِي الحَقِيقَةِ قَدْ تَكُونُ دَلِيلَ فَرَاغٍ يُغَطَّى بِالضَّجِيجِ.",
+   "ar": "It is as if nations thought an abundance of cultural output proved vitality, when in fact it may prove a void covered over with noise. (كأنّ; تظنّ أنّ; قد تكون دليلَ; يُغطَّى passive)",
+   "bytes": 82605
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ar-c2-day08-s09",
+   "en": "وَمَنْ قَالَ إِنَّ النَّاسَ يَحْتَاجُونَ إِلَى مَا يُحِبُّونَهُ فَقَطْ فَقَدْ نَسِيَ أَنَّ أَعْظَمَ مَا غَيَّرَ النَّاسَ لَمْ يَكُنْ مِمَّا أَحَبُّوهُ فِي البِدَايَةِ.",
+   "ar": "Whoever says people need only what they already like has forgotten that the greatest things that changed people were not what they loved at first. (ومن قال إنّ; ما يحبّونه; فقد نسيَ أنّ; ما غيّر الناسَ; ممّا أحبّوه)",
+   "bytes": 79149
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ar-c2-day08-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ السُّؤَالَ لَيْسَ: هَلْ تُبَاعُ الثَّقَافَةُ؟ بَلْ: مَنْ يَدْفَعُ ثَمَنَهَا، وَمَاذَا يُرِيدُ فِي المُقَابِلِ؟",
+   "ar": "The truth is that the question is not whether culture is sold but who pays its price and what they want in return. (الحقيقة أنّ; ليس: هل ... بل: من يدفع; ماذا يريد; في المقابل)",
+   "bytes": 68589
+  }
+ ]
+}
