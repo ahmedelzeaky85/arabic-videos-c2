@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ar-c2-day16-s01",
+   "en": "لَقَدْ ظَنَّ الإِنْسَانُ أَنَّهُ يَقْتُلُ الوَقْتَ بِالتَّسْلِيَةِ، وَالحَقِيقَةُ أَنَّ الوَقْتَ يَقْتُلُهُ وَهُوَ يَضْحَكُ.",
+   "ar": "Man thought he was killing time with amusement, and the truth is that time kills him while he laughs. (لقد + past; أنّه يقتل; وهو يضحك, hāl)",
+   "bytes": 61485
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ar-c2-day16-s02",
+   "en": "أَلَا يَعْلَمُ مَنْ يَنْتَظِرُ مُعْجِزَةً أَنَّ الاِنْتِظَارَ نَفْسَهُ فِعْلٌ، وَأَنَّ مَنْ يَنْتَظِرُ سَنَةً قَدْ عَاشَهَا فِي الاِنْتِظَارِ لَا فِي الحَيَاةِ؟",
+   "ar": "Does the one waiting for a miracle not know that waiting is itself an act, and that one who waits a year has spent it in waiting, not in living? (ألا يعلمُ; من ينتظر; أنّ الانتظارَ نفسَه فعلٌ; قد عاشها)",
+   "bytes": 87981
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ar-c2-day16-s03",
+   "en": "إِنَّمَا يَطُولُ الاِنْتِظَارُ عِنْدَ مَنْ يَعُدُّ الدَّقَائِقَ، وَيَقْصُرُ عِنْدَ مَنْ يَشْغَلُهَا، وَالدَّقَائِقُ نَفْسُهَا لَا تَتَغَيَّرُ.",
+   "ar": "Waiting is long for the one who counts the minutes and short for the one who fills them, and the minutes themselves do not change. (إنّما; عند من يعدّ; عند من يشغلها; الدقائقُ نفسُها)",
+   "bytes": 76845
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ar-c2-day16-s04",
+   "en": "رُبَّ سَنَةٍ مَرَّتْ كَأَنَّهَا لَيْلَةٌ لِأَنَّهَا كَانَتْ مَمْلُوءَةً، وَرُبَّ لَيْلَةٍ مَرَّتْ كَأَنَّهَا سَنَةٌ لِأَنَّهُ لَمْ يَكُنْ فِيهَا شَيْءٌ يُذْكَرُ.",
+   "ar": "Many a year has passed like a night because it was full, and many a night has passed like a year because nothing in it was worth remembering. (رُبَّ twice; كأنّها; لأنّها كانت مملوءةً; شيءٌ يُذكرُ, passive)",
+   "bytes": 81261
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ar-c2-day16-s05",
+   "en": "بَيْدَ أَنَّ الوَقْتَ لَا يُدْرَكُ إِلَّا حِينَ يَنْقُصُ، فَمَنْ لَمْ يَفْقِدْ شَيْئًا مِنْهُ لَا يَعْرِفْ قِيمَتَهُ، وَهَذَا هُوَ سَبَبُ غَفْلَةِ الشَّبَابِ.",
+   "ar": "Yet time is felt only when it runs short: whoever has lost none of it does not know its worth, and that is the reason for the heedlessness of youth. (بيد أنّ; لا يُدرك passive; إلا حين ينقصُ; سببُ غفلةِ)",
+   "bytes": 73581
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ar-c2-day16-s06",
+   "en": "لَا سِيَّمَا أَنَّ الاِنْتِظَارَ الطَّوِيلَ يُغَيِّرُ مَنْ يَنْتَظِرُ، فَيَصِلُ إِلَيْهِ مَا اِنْتَظَرَهُ وَهُوَ إِنْسَانٌ آخَرُ لَا يَعْرِفُ مَاذَا يَفْعَلُ بِهِ.",
+   "ar": "Especially since a long wait changes the one who waits: what he waited for reaches him when he is another person who does not know what to do with it. (لا سيّما أنّ; من ينتظر; ما انتظره; وهو إنسانٌ آخرُ, hāl)",
+   "bytes": 79341
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ar-c2-day16-s07",
+   "en": "كَأَنَّ النَّاسَ يَظُنُّونَ أَنَّ الوَقْتَ خَزَانَةٌ يُمْكِنُ أَنْ تُفْتَحَ فِي أَيِّ لَحْظَةٍ، ثُمَّ يَكْتَشِفُونَ أَنَّهَا تُغْلَقُ مِنْ غَيْرِ إِشْعَارٍ.",
+   "ar": "It is as if people thought time were a store that can be opened at any moment, then discover it shuts without notice. (كأنّ; يظنّون أنّ; يمكن أنْ تُفتحَ, passive; تُغلقُ, passive; من غير إشعارٍ)",
+   "bytes": 79149
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ar-c2-day16-s08",
+   "en": "وَمَا أَثْمَنَ مَا يُنْفِقُهُ الإِنْسَانُ فِي أَنْ يَنْتَظِرَ مَنْ لَا يَأْتِي، وَمَا أَرْخَصَ مَا يُنْفِقُهُ فِي أَنْ يَعْمَلَ وَهُوَ لَا يَعْرِفُ إِلَى أَيْنَ يَصِلُ.",
+   "ar": "How costly is the time a person spends waiting for someone who will not come, and how cheap the time he spends working without knowing where he will arrive. (ما أثمنَ / ما أرخصَ, exclamatory; أنْ ينتظرَ; من لا يأتي; إلى أين يصلُ)",
+   "bytes": 84141
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ar-c2-day16-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ كَيْفَ نُطِيلُ أَعْمَارَنَا، وَإِنَّمَا كَيْفَ لَا نُضَيِّعُ مِنْهَا مَا لَا يَعُودُ، فَالعُمْرُ لَا يُقَاسُ بِمَا بَقِيَ بَلْ بِمَا اُسْتُثْمِرَ.",
+   "ar": "The question is not how we lengthen our lives but how we avoid wasting what does not return: a life is measured not by what remains but by what was invested. (إنّ; ليس كيف ... وإنّما كيف; ما لا يعودُ; ما بقيَ / ما اُستثمرَ, passive)",
+   "bytes": 94125
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ar-c2-day16-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ مَنْ لَا يَعْرِفُ قِيمَةَ سَاعَةٍ لَا يَعْرِفُ قِيمَةَ عُمْرٍ، وَمَنْ أَضَاعَ سَاعَةً بِحُجَّةِ أَنَّهَا صَغِيرَةٌ سَيُضِيعُ مَا هُوَ أَكْبَرُ مِنْهَا.",
+   "ar": "The truth is that whoever does not know the worth of an hour does not know the worth of a life, and whoever wastes an hour on the plea that it is small will waste what is larger. (الحقيقة أنّ; من لا يعرف; بحجّة أنّها صغيرةٌ; ما هو أكبرُ)",
+   "bytes": 99309
+  }
+ ]
+}
