@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ar-c2-day13-s01",
+   "en": "لَقَدْ أَخَذَ جِيلُنَا مِنَ الأَرْضِ أَكْثَرَ مِمَّا يَحِقُّ لَهُ، وَسَيُحَاسَبُ عَلَى ذَلِكَ جِيلٌ لَمْ يَكُنْ شَهِيدًا عَلَى العَقْدِ.",
+   "ar": "Our generation has taken from the earth more than its due, and a generation that was not witness to the contract will be held to account for it. (لقد + past; أكثر مما يحقّ له; سيُحاسبُ passive; شهيدًا)",
+   "bytes": 78765
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ar-c2-day13-s02",
+   "en": "أَلَيْسَ مِنَ العَدْلِ أَنْ نَسْأَلَ: بِأَيِّ حَقٍّ نَسْتَهْلِكُ مَا لَمْ نَصْنَعْ، وَنُورِثُ مَنْ بَعْدَنَا دَيْنًا لَمْ يَخْتَرْهُ؟",
+   "ar": "Is it not a matter of justice to ask: by what right do we consume what we did not make and leave those after us a debt they never chose? (أليس من العدل أنْ; بأي حقٍّ; ما لم نصنع; دَينًا لم يخترْه)",
+   "bytes": 66861
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ar-c2-day13-s03",
+   "en": "إِنَّمَا تُقَاسُ سِيَاسَةُ الأَجْيَالِ بِمَا تَتْرُكُهُ لَا بِمَا تَقُولُهُ، وَمَنْ تَرَكَ لِمَنْ بَعْدَهُ مَاءً صَالِحًا فَقَدْ كَتَبَ خُطْبَةً لَا تُنْسَى.",
+   "ar": "A policy toward the generations is measured by what it leaves, not by what it says; whoever leaves clean water to those after him has written a speech that is not forgotten. (إنّما; تُقاس passive; بما تتركه; ماءً صالحًا; لا تُنسى, passive)",
+   "bytes": 87981
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ar-c2-day13-s04",
+   "en": "رُبَّ مَشْرُوعٍ عَظِيمٍ بُنِيَ فِي خَمْسِ سَنَوَاتٍ وَكَلَّفَ الأَجْيَالَ القَادِمَةَ مِئَةَ سَنَةٍ مِنَ الدَّيْنِ، وَنَحْنُ نُسَمِّيهِ إِنْجَازًا.",
+   "ar": "Many a great project built in five years has cost the coming generations a hundred years of debt, and we call it an achievement. (رُبَّ; بُنيَ passive; كلَّفَ + two objects; نسمّيه إنجازًا)",
+   "bytes": 84525
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ar-c2-day13-s05",
+   "en": "بَيْدَ أَنَّ الحُكْمَ عَلَى الأَجْيَالِ السَّابِقَةِ سَهْلٌ، وَأَصْعَبُ مِنْهُ أَنْ نَسْأَلَ: مَاذَا نَفْعَلُ نَحْنُ بِمَا وَرِثْنَاهُ؟",
+   "ar": "Yet judging past generations is easy; harder is to ask what we ourselves are doing with what we inherited. (بيد أنّ; الحكمُ على ... سهلٌ; وأصعبُ منه أنْ; ماذا نفعل)",
+   "bytes": 66669
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ar-c2-day13-s06",
+   "en": "لَا سِيَّمَا أَنَّ الأَثَرَ الَّذِي نَتْرُكُهُ لَا يُرَى فِي حَيَاتِنَا، فَلَا أَحَدَ يُحَاسَبُ عَلَى مَا لَنْ يَشْهَدَهُ، وَهَذِهِ هِيَ مُشْكِلَةُ العَدْلِ بَيْنَ الأَجْيَالِ.",
+   "ar": "Especially since the trace we leave is not seen in our own lifetime: no one is held to account for what he will never witness, and that is the problem of justice between generations. (لا سيّما أنّ; ما نتركه; لا يُرى passive; لَن يشهدَه; مشكلةُ العدلِ)",
+   "bytes": 80109
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ar-c2-day13-s07",
+   "en": "كَأَنَّ الأَرْضَ عَارِيَّةٌ نَأْخُذُهَا مِنْ أَطْفَالِنَا، فَنَسْتَعِيرُهَا لَا نَمْلِكُهَا، وَلَكِنَّنَا نَتَصَرَّفُ فِيهَا كَمُلَّاكٍ.",
+   "ar": "It is as if the earth were a loan we take from our children: we borrow it rather than own it, yet we dispose of it as owners. (كأنّ; عاريةٌ نأخذها; نستعيرها لا نملكها; نتصّرّف فيها كمُلّاكٍ)",
+   "bytes": 81261
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ar-c2-day13-s08",
+   "en": "وَمَا أَغْفَلَ مَنْ يُنَاقِشُ مِيزَانِيَّةَ عَامٍ وَاحِدٍ وَلَا يَنْظُرُ إِلَى خَمْسِينَ عَامًا، فَالأُولَى تُقَاسُ بِالأَصْوَاتِ وَالثَّانِيَةُ بِمَا يَبْقَى بَعْدَ الأَصْوَاتِ.",
+   "ar": "How negligent is the one who debates a single year's budget and never looks at fifty: the first is measured in votes, the second by what remains after the votes. (ما أغفلَ, exclamatory; من يناقش; ولا ينظرُ; تُقاس passive; ما يبقى)",
+   "bytes": 92781
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ar-c2-day13-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ مَاذَا نَتْرُكُ لِأَوْلَادِنَا مِنْ مَالٍ، وَإِنَّمَا أَيَّ عَالَمٍ نَتْرُكُ لَهُمْ لِيَعِيشُوا فِيهِ بِكَرَامَةٍ.",
+   "ar": "The question is not what money we leave our children but what world we leave them to live in with dignity. (إنّ; ليس ماذا ... وإنّما أيَّ عالمٍ; لِيَعيشوا, purpose; بكرامةٍ)",
+   "bytes": 73965
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ar-c2-day13-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ كُلَّ جِيلٍ يَظُنُّ نَفْسَهُ آخِرَ الأَجْيَالِ، وَهَذَا هُوَ مَا يَجْعَلُهُ يَأْخُذُ بِلَا حِسَابٍ، ثُمَّ يَأْتِي مَنْ بَعْدَهُ لِيَدْفَعَ.",
+   "ar": "The truth is that every generation thinks itself the last, and that is what makes it take without reckoning, and then those after it come to pay. (الحقيقة أنّ; يظنّ نفسَه; ما يجعله; بلا حسابٍ; لِيَدفعَ)",
+   "bytes": 82989
+  }
+ ]
+}
