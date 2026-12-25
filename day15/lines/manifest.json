@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "ar-c2-day15-s01",
+   "en": "لَقَدْ أَتَاحَتِ الشَّاشَةُ لِكُلِّ إِنْسَانٍ أَنْ يَحْكِيَ حِكَايَتَهُ، وَلَكِنَّهَا أَتَاحَتْ لَهُ أَيْضًا أَنْ يَنْسَى أَنَّ لَهُ حِكَايَةً أُخْرَى لَا تُقَالُ.",
+   "ar": "The screen has allowed every person to tell his story, but it has also allowed him to forget that he has another story that cannot be told. (لقد + past; أتاحت ... أنْ يحكيَ; أتاحت له أيضًا أنْ ينسى; حكايةً أخرى لا تُقالُ, passive)",
+   "bytes": 86445
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "ar-c2-day15-s02",
+   "en": "أَلَمْ تَرَ أَنَّ النَّاسَ صَارُوا يَكْتُبُونَ لِمَنْ لَا يَعْرِفُونَ، وَيُخْفُونَ عَنْ مَنْ يَعْرِفُونَ، ثُمَّ يَشْتَكُونَ مِنَ الوَحْدَةِ؟",
+   "ar": "Do you not see that people now write to those they do not know and hide from those they do, then complain of loneliness? (ألم ترَ; صاروا; لِمن لا يعرفون; عمّن يعرفون; من الوحدةِ)",
+   "bytes": 65709
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "ar-c2-day15-s03",
+   "en": "إِنَّمَا تَتَكَوَّنُ الهُوِيَّةُ فِي النَّظَرِ إِلَى الآخَرِ، وَحِينَ يَكُونُ الآخَرُ مِرْآةً تُرِي مَا نُرِيدُ فَقَطْ، فَإِنَّنَا نُحِبُّ صُورَةً لَا نَحْنُ.",
+   "ar": "Identity forms in being seen by the other, and when the other is a mirror showing only what we want, we fall in love with an image that is not us. (إنّما; حين يكون; تُري ما نريد فقط; صورةً لا نحن)",
+   "bytes": 88749
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "ar-c2-day15-s04",
+   "en": "رُبَّ شَابٍّ بَنَى لِنَفْسِهِ اِسْمًا فِي عَالَمٍ لَا جَسَدَ فِيهِ، ثُمَّ وَجَدَ أَنَّهُ لَا يَعْرِفُ مَنْ يَكُونُ إِذَا أُغْلِقَ الحِسَابُ.",
+   "ar": "Many a young person has built himself a name in a world with no body in it, then found he does not know who he is if the account is closed. (رُبَّ; لِنفسه اسمًا; عالمٍ لا جسدَ فيه; من يكونُ إذا أُغلقَ الحسابُ, passive)",
+   "bytes": 77421
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "ar-c2-day15-s05",
+   "en": "بَيْدَ أَنَّ الشَّاشَةَ لَيْسَتْ عَدُوًّا، وَإِنَّمَا مَرْآةٌ كَبِيرَةٌ تُظْهِرُ مَا فِينَا بِسُرْعَةٍ أَكْبَرَ مِمَّا كُنَّا نُظْهِرُهُ، وَالمُشْكِلَةُ فِينَا لَا فِيهَا.",
+   "ar": "Yet the screen is not an enemy but a large mirror showing what is in us faster than we used to show it, and the problem is in us, not in it. (بيد أنّ; ليست عدوًّا; وإنّما مرآةٌ; أسرعَ مما; المشكلةُ فينا لا فيها)",
+   "bytes": 84525
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "ar-c2-day15-s06",
+   "en": "لَا سِيَّمَا أَنَّ الأَغْلَاطَ الَّتِي نَرْتَكِبُهَا فِي الصِّغَرِ كَانَتْ تُنْسَى، وَاليَوْمَ تُحْفَظُ، فَصَارَ الإِنْسَانُ يَحْمِلُ مَاضِيَهُ كَامِلًا فِي جَيْبِهِ.",
+   "ar": "Especially since the mistakes we made young used to be forgotten and are now kept, so a person carries his whole past in his pocket. (لا سيّما أنّ; التي نرتكبها; كانت تُنسى passive; تُحفظ passive; صار ... يحملُ)",
+   "bytes": 86445
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "ar-c2-day15-s07",
+   "en": "كَأَنَّ الهُوِيَّةَ صَارَتْ عَمَلًا يُقَدَّمُ كُلَّ يَوْمٍ لِجُمْهُورٍ لَا يَعْرِفُهُ صَاحِبُهُ، وَمَنْ تَعِبَ مِنَ التَّمْثِيلِ لَمْ يَجِدْ إِلَّا أَنْ يَخْتَفِيَ.",
+   "ar": "It is as if identity has become a performance given every day to an audience its owner does not know, and whoever tires of acting finds nothing to do but disappear. (كأنّ; صارت عملًا يُقدَّمُ, passive; جمهورٍ لا يعرفه; من تعبَ; أنْ يختفيَ)",
+   "bytes": 82989
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "ar-c2-day15-s08",
+   "en": "وَمَا أَغْبَنَ أَنْ نُقَايِضَ سِرَّنَا بِظُهُورِنَا، فَنَحْنُ نَعْرِفُ أَنَّ الظُّهُورَ يَنْتَهِي، وَالسِّرُّ هُوَ مَا يَبْقَى بَعْدَ أَنْ يَنْظُرَ النَّاسُ إِلَيْنَا.",
+   "ar": "How foolish a bargain it is to trade our privacy for our visibility, for we know that visibility ends while the private self is what remains after people have looked at us. (ما أغبنَ, exclamatory; أنْ نقايضَ; سرَّنا بظهورنا; ما يبقى; بعد أنْ ينظرَ)",
+   "bytes": 78765
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "ar-c2-day15-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ هَلْ نَظْهَرُ أَمْ لَا، فَإِنَّ الظُّهُورَ لَمْ يَعُدْ اِخْتِيَارًا، وَإِنَّمَا: مَنْ نَكُونُ حِينَ لَا يَنْظُرُ إِلَيْنَا أَحَدٌ؟",
+   "ar": "The question is not whether we appear, since appearing is no longer a choice, but: who are we when no one is looking at us? (إنّ; ليس هل ... وإنّما; لم يعدْ اختيارًا; حين لا ينظرُ إلينا أحدٌ)",
+   "bytes": 87789
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "ar-c2-day15-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ كُلَّ زَمَنٍ يَصْنَعُ مِرْآتَهُ، وَمَنْ لَا يَعْرِفُ نَفْسَهُ يَرَى فِيهَا مَا يَصْنَعُهُ غَيْرُهُ، ثُمَّ يَظُنُّ أَنَّهُ هُوَ.",
+   "ar": "The truth is that every age makes its own mirror, and whoever does not know himself sees in it what others have made, then thinks it is he. (الحقيقة أنّ; من لا يعرف نفسَه; ما يصنعه غيرُه; يظنّ أنّه هو)",
+   "bytes": 75309
+  }
+ ]
+}
