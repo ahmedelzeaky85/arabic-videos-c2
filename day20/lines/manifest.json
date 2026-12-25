@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "ar-c2-day20-s01",
+   "en": "لَقَدْ عَلِمَ القَدَمَاءُ أَنَّ الجَمْعَ يَحْتَاجُ إِلَى مَا يَحْتَاجُ إِلَيْهِ الفَرْدُ: عَقْلٌ يُدَبِّرُ، وَقَلْبٌ يَضْبِطُ، وَإِلَّا صَارَ الجَمْعُ غَابَةً.",
+   "ar": "The ancients knew that a crowd needs what an individual needs: a mind to manage and a heart to restrain, otherwise the crowd becomes a forest. (لقد + past; ما يحتاج إليه الفردُ; عقلٌ يُدبّرُ; وإلّا صارَ)",
+   "bytes": 75885
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "ar-c2-day20-s02",
+   "en": "أَلَا يَسْأَلُ مَنْ يُشَجِّعُ الجَمْعَ عَلَى الغَضَبِ: مَنْ سَيُوقِفُهُ بَعْدَ أَنْ يَبْدَأَ، وَمَنْ سَيَتَحَمَّلُ مَا يَفْعَلُ؟",
+   "ar": "Does the one who stirs a crowd to anger ever ask who will stop it once it starts, and who will bear what it does? (ألا يسألُ; من يشجّع; من سيوقفه; ما يفعلُ)",
+   "bytes": 73005
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "ar-c2-day20-s03",
+   "en": "إِنَّمَا يَضْعُفُ العَقْلُ الجَمْعِيُّ حِينَ تَكُونُ المُشَارَكَةُ فِي القَرَارِ بِلَا مُشَارَكَةٍ فِي المَسْؤُولِيَّةِ، فَحِينَئِذٍ يَقُولُ كُلٌّ: لَيْسَ أَنَا.",
+   "ar": "Collective reason weakens when participation in the decision comes without participation in responsibility: then each says, not I. (إنّما; حين تكون المشاركةُ; فحينئذٍ; ليس أنا)",
+   "bytes": 82221
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "ar-c2-day20-s04",
+   "en": "رُبَّ حَقِيقَةٍ قَتَلَهَا الجَمْعُ بِالتَّصْفِيقِ، وَرُبَّ بَاطِلٍ عَاشَ سَنَوَاتٍ لِأَنَّ أَحَدًا لَمْ يَجْرُؤْ عَلَى مُخَالَفَةِ الأَكْثَرِيَّةِ.",
+   "ar": "Many a truth has been killed by a crowd's applause, and many a falsehood has lived for years because no one dared oppose the majority. (رُبَّ twice; قتلَه الجمعُ بالتصفيقِ; لأنّ أحدًا لم يجرؤْ على)",
+   "bytes": 80301
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "ar-c2-day20-s05",
+   "en": "بَيْدَ أَنَّ الجَمْعَ لَيْسَ شَرًّا فِي نَفْسِهِ، فَقَدْ بَنَى النَّاسُ جَمِيعًا مَا لَمْ يَبْنِهِ فَرْدٌ قَطُّ، وَالمُشْكِلَةُ فِي كَيْفَ يُفَكِّرُ لَا فِي أَنَّهُ يَجْتَمِعُ.",
+   "ar": "Yet a crowd is not evil in itself: people together have built what no individual ever built, and the problem is in how it thinks, not in that it gathers. (بيد أنّ; ليس شرًّا; ما لم يبنِه فردٌ قطّ; كيف يفكّرُ; لا في أنّه يجتمعُ)",
+   "bytes": 79149
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "ar-c2-day20-s06",
+   "en": "لَا سِيَّمَا أَنَّ الجَمْعَ يَشْعُرُ بِقُوَّةٍ لَا يَمْلِكُهَا الفَرْدُ، فَيَقُولُ مَا لَا يَجْرُؤُ عَلَيْهِ وَحْدَهُ، ثُمَّ يَنْسَى بَعْدَ التَّفَرُّقِ أَنَّهُ قَالَهُ.",
+   "ar": "Especially since a crowd feels a strength the individual does not have, and says what he would never dare alone, then forgets after dispersing that he said it. (لا سيّما أنّ; ما لا يجرؤ عليه وحدَه; ما قاله)",
+   "bytes": 84141
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "ar-c2-day20-s07",
+   "en": "كَأَنَّ الجَمْعَ كَائِنٌ لَهُ رَأْسٌ وَاحِدٌ وَلَا ذَاكِرَةَ لَهُ، فَهُوَ يَحْمِي فِي اللَّحْظَةِ وَيَنْسَى فِي الغَدِ، وَمَنْ يَبْنِي عَلَيْهِ يَبْنِي عَلَى الرَّمْلِ.",
+   "ar": "It is as if the crowd were a being with one head and no memory: it boils in the moment and forgets by the next day, and whoever builds on it builds on sand. (كأنّ; له رأسٌ واحدٌ ولا ذاكرةَ له; يبني عليه)",
+   "bytes": 90285
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "ar-c2-day20-s08",
+   "en": "وَمَا أَخْطَرَ أَنْ يَسْتَخْدِمَ قَلِيلٌ جَمْعًا كَثِيرًا لِأَغْرَاضٍ لَا يَعْرِفُهَا ذَلِكَ الجَمْعُ، فَحِينَئِذٍ يَكُونُ الجَمْعُ سِلَاحًا وَصَاحِبُهُ هُوَ الَّذِي يُوَجِّهُهُ.",
+   "ar": "How dangerous it is when a few use a great crowd for purposes the crowd does not know: then the crowd is a weapon and its user is the one aiming it. (ما أخطرَ; أنْ يستخدمَ; لِأغراضٍ لا يعرفها; سِلاحًا ... الذي يوجّهه)",
+   "bytes": 107565
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "ar-c2-day20-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ هَلْ نَثِقُ بِالجَمَاعَةِ أَمْ بِالفَرْدِ، وَإِنَّمَا كَيْفَ نُبْقِي فِي الجَمَاعَةِ مَنْ يَقُولُ لَا حِينَ يَقُولُ الجَمِيعُ نَعَمْ، وَيَجِدُ مَنْ يَسْمَعُهُ.",
+   "ar": "The question is not whether we trust the group or the individual but how we keep within the group someone who says no when everyone says yes, and finds someone to hear him. (إنّ; ليس هل ... وإنّما كيف; من يقول لا; حين يقول الجميعُ; من يسمعه)",
+   "bytes": 96429
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "ar-c2-day20-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الأُمَمَ لَا تَسْقُطُ بِكَثْرَةِ أَعْدَائِهَا، وَإِنَّمَا بِقِلَّةِ مَنْ يَجْرُؤُ فِيهَا عَلَى أَنْ يَقُولَ مَا يَعْرِفُهُ الجَمِيعُ وَلَا يَقُولُهُ أَحَدٌ.",
+   "ar": "The truth is that nations do not fall through the number of their enemies but through the fewness of those who dare say what everyone knows and no one says. (الحقيقة أنّ; لا تسقطُ بكثرةِ; وإنّما بقلةِ من يجرؤُ; ما يعرفه الجميعُ ولا يقوله أحدٌ)",
+   "bytes": 80685
+  }
+ ]
+}
