@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ar-c2-day23-s01",
+   "en": "لَقَدْ أَتَاحَتِ الآلَةُ لِلْإِنْسَانِ أَنْ يَعْرِفَ فِي دَقِيقَةٍ مَا كَانَ يَحْتَاجُ إِلَى سَنَةٍ، وَلَمْ تُتَحْ لَهُ أَنْ يَعْرِفَ مَاذَا يَفْعَلُ بِمَا عَرَفَ.",
+   "ar": "The machine has let a person know in a minute what used to take a year, and it has not let him know what to do with what he knows. (لقد + past; أتاحت ... أنْ يعرفَ; لم تُتَحْ passive; ماذا يفعلُ)",
+   "bytes": 84141
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ar-c2-day23-s02",
+   "en": "أَلَا يَخْشَى مَنْ يَتْرُكُ التَّفْكِيرَ لِلْآلَةِ أَنْ يَجِدَ نَفْسَهُ بَعْدَ سَنَوَاتٍ لَا يَسْتَطِيعُ أَنْ يُفَكِّرَ بِلَاهَا، كَمَا لَا يَمْشِي مَنْ نَسِيَ المَشْيَ؟",
+   "ar": "Does the one who leaves thinking to the machine not fear finding himself, years later, unable to think without it, the way one who has forgotten how to walk no longer walks? (ألا يخشى; من يترك; أنْ يجدَ; كما لا يمشي من نسيَ)",
+   "bytes": 80685
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ar-c2-day23-s03",
+   "en": "إِنَّمَا تَنْفَعُ الآلَةُ مَنْ يَعْرِفُ مَا يُرِيدُ، وَتَضُرُّ مَنْ لَا يَعْرِفُ، فَهِيَ تُكَثِّفُ جُهْدَ العَامِلِ وَتُكَثِّفُ أَيْضًا خَطَأَ الجَاهِلِ.",
+   "ar": "The machine helps whoever knows what he wants and harms whoever does not: it multiplies the worker's effort and multiplies the ignorant man's error. (إنّما; من يعرف; تُكثّف ... وتُكثّف)",
+   "bytes": 83181
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ar-c2-day23-s04",
+   "en": "رُبَّ طَالِبٍ حَفِظَ كُلَّ شَيْءٍ وَلَمْ يَفْهَمْ شَيْئًا، وَالآلَةُ تُسَاعِدُهُ عَلَى الحِفْظِ أَكْثَرَ مِنْ أَيِّ وَقْتٍ، وَهَذَا يَجْعَلُ خَطَرَهُ أَكْبَرَ.",
+   "ar": "Many a student has memorised everything and understood nothing, and the machine helps him memorise more than ever, which makes his danger greater. (رُبَّ; حفظَ ... ولم يفهمْ; تُساعدُه; أكثرَ من أيّ وقتٍ; يجعل + خطَرَه أكبرَ)",
+   "bytes": 91821
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ar-c2-day23-s05",
+   "en": "بَيْدَ أَنَّ لَوْمَ الآلَةِ عَلَى جَهْلِنَا لَوْمُ المِرْآةِ عَلَى وُجُوهِنَا، فَهِيَ لَا تَصْنَعُ مَا نَحْنُ، وَإِنَّمَا تُظْهِرُهُ بِسُرْعَةٍ لَمْ نَعْتَدْ عَلَيْهَا.",
+   "ar": "Yet blaming the machine for our ignorance is blaming the mirror for our faces: it does not make what we are, it shows it with a speed we are not used to. (بيد أنّ; لومُ الآلةِ على جهلِنا; لومُ المرآةِ; ما نحن; ما نعتدْ عليه)",
+   "bytes": 83181
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ar-c2-day23-s06",
+   "en": "لَا سِيَّمَا أَنَّ السُّؤَالَ الَّذِي كَانَ يَحْتَاجُ أُسْبُوعَ بَحْثٍ صَارَ يُجَابُ فِي لَحْظَةٍ، فَاخْتَفَتْ مَهَارَةُ البَحْثِ وَبَقِيَ الجَوَابُ بِلَا صَاحِبٍ.",
+   "ar": "Especially since a question that once took a week of research is now answered in a moment, so the skill of research has vanished and the answer is left with no owner. (لا سيّما أنّ; الذي كان يحتاج; صار يُجابُ, passive; بلا صاحبٍ)",
+   "bytes": 84141
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ar-c2-day23-s07",
+   "en": "كَأَنَّ المَعْرِفَةَ صَارَتْ مَاءً يَأْتِي فِي أَنَابِيبَ، فَلَا أَحَدَ يَعْرِفُ مِنْ أَيْنَ جَاءَ، وَلَا أَحَدَ يَسْأَلُ هَلْ هُوَ صَالِحٌ لِلشُّرْبِ.",
+   "ar": "It is as if knowledge had become water arriving in pipes: no one knows where it came from and no one asks whether it is fit to drink. (كأنّ; صارت ماءً; يأتي; هل هو صالحٌ)",
+   "bytes": 73005
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ar-c2-day23-s08",
+   "en": "وَمَا أَخْطَرَ أَنْ تُعَلِّمَ الآلَةَ أَطْفَالَنَا وَهُمْ لَا يَعْرِفُونَ أَنَّهَا تَعْلَمُ مَا لَا تَعْلَمُ، فَيَأْخُذُونَ كُلَّ جَوَابٍ كَأَنَّهُ وَحْيٌ.",
+   "ar": "How dangerous it is when the machine teaches our children while they do not know that it knows what it does not know, so they take every answer as revelation. (ما أخطرَ; أنْ تُعلّمَ; وهم لا يعرفون hāl; ما لا تعلمُ; كأنّه وحيٌ)",
+   "bytes": 88749
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ar-c2-day23-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ هَلْ نَمْنَعُ الآلَةَ، فَإِنَّ مَنْعَهَا لَمْ يَعُدْ مُمْكِنًا، وَإِنَّمَا كَيْفَ نُبْقِي فِي أَبْنَائِنَا مَا لَا تَسْتَطِيعُ الآلَةُ أَنْ تُعْطِيَهُ: الشَّكَّ وَالرَّغْبَةَ فِي السُّؤَالِ.",
+   "ar": "The question is not whether we ban the machine, for banning it is no longer possible, but how we keep in our children what the machine cannot give: doubt and the desire to ask. (إنّ; ليس هل ... وإنّما كيف; ما لا تستطيع الآلةُ أنْ تعطيَه; الشكَّ والرغبةَ)",
+   "bytes": 98349
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ar-c2-day23-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ كُلَّ آلَةٍ تُوَفِّرُ الجُهْدَ تَسْأَلُ الإِنْسَانَ سُؤَالًا جَدِيدًا: مَاذَا سَيَفْعَلُ بِالوَقْتِ الَّذِي وَفَّرَتْهُ لَهُ؟ وَالجَوَابُ عَنْهُ لَيْسَ تِقْنِيًّا.",
+   "ar": "The truth is that every machine that saves effort asks a person a new question: what will he do with the time it saved him? And the answer to that is not technical. (الحقيقة أنّ; تُوفّر ... تسألُ; ما سيفعلُ; الذي وفّرته; ليس تقنيًّا)",
+   "bytes": 96045
+  }
+ ]
+}
