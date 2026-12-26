@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ar-c2-day29-s01",
+   "en": "لَقَدْ سُمِّيَ النَّقْدُ عَيْبًا حِينَ كَانَ صَاحِبُهُ يَنْقُدُ النَّاسَ، وَسُمِّيَ عِلْمًا حِينَ كَانَ يَنْقُدُ نَفْسَهُ، وَالفَرْقُ فِي المَوْضُوعِ لَا فِي الفِعْلِ.",
+   "ar": "Criticism was called a fault when its owner criticised people and called knowledge when he criticised himself, and the difference lies in the object, not in the act. (لقد + past; سُمِّيَ passive twice; حين كان; الفرقُ في الموضوعِ لا في الفعلِ)",
+   "bytes": 92781
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ar-c2-day29-s02",
+   "en": "أَلَا يَعْلَمُ مَنْ يَرْفُضُ النَّقْدَ أَنَّهُ يَرْفُضُ أَنْ يَعْرِفَ، وَأَنَّ مَنْ لَا يَعْرِفُ خَطَأَهُ لَا يَعْرِفُ صَوَابَهُ أَيْضًا؟",
+   "ar": "Does the one who rejects criticism know that he rejects knowing, and that whoever does not know his error does not know his correctness either? (ألا يعلمُ; من يرفض; أنّه يرفضُ أنْ يعرفَ; خطأَه / صوابَه)",
+   "bytes": 65901
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ar-c2-day29-s03",
+   "en": "إِنَّمَا يَكُونُ النَّقْدُ نَافِعًا حِينَ يَكُونُ عَنْ سَبَبٍ يُقَالُ، لَا عَنْ مَوْقِفٍ يُشْعَرُ بِهِ، فَأَكْثَرُ النَّاسِ يَشْعُرُونَ وَلَا يَقُولُونَ، وَقَلِيلٌ مِنْهُمْ يَقُولُ وَلَا يُبَيِّنُ.",
+   "ar": "Criticism is useful only when it comes with a stated reason and not with a felt attitude: most people feel and do not say, and few of them say and do not explain. (إنّما; حين يكون; عن سببٍ يُقالُ, passive; عن موقفٍ يُشعرُ به, passive; يقولُ ولا يبيّنُ)",
+   "bytes": 116205
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ar-c2-day29-s04",
+   "en": "رُبَّ نَقْدٍ صَحِيحٍ قِيلَ بِطَرِيقَةٍ خَاطِئَةٍ فَلَمْ يُسْمَعْ، وَرُبَّ نَقْدٍ خَاطِئٍ قِيلَ بِطَرِيقَةٍ حَسَنَةٍ فَأَضَرَّ، فَالطَّرِيقَةُ لَيْسَتْ زِينَةً بَلْ جُزْءٌ مِنَ المَعْنَى.",
+   "ar": "Many a correct criticism was said the wrong way and went unheard, and many a wrong one was said well and did harm: the manner is not decoration but part of the meaning. (رُبَّ twice; قيلَ passive; فلم يُسمعْ passive; فأضرَّ; ليست زينةً بل جزءًا)",
+   "bytes": 110829
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ar-c2-day29-s05",
+   "en": "بَيْدَ أَنَّ النَّقْدَ الَّذِي لَا يَتْرُكُ لِصَاحِبِهِ بَابًا لِلْإِصْلَاحِ لَيْسَ نَقْدًا، وَإِنَّمَا هُوَ إِعْلَانُ حُكْمٍ، وَمَنْ أَرَادَ أَنْ يُصْلِحَ تَرَكَ لِمَنْ أَمَامَهُ مَا يَفْعَلُهُ.",
+   "ar": "Yet criticism that leaves its target no door to repair is not criticism but the announcing of a verdict, and whoever wants to mend leaves the one before him something to do. (بيد أنّ; الذي لا يتركُ; لَيْسَ نقدًا; وإنّما هو إعلانُ; ما يفعله)",
+   "bytes": 90669
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ar-c2-day29-s06",
+   "en": "لَا سِيَّمَا أَنَّ النَّقْدَ يَحْتَاجُ إِلَى مَعْرِفَةٍ بِمَا يَنْقُدُهُ، فَمَنْ نَقَدَ كِتَابًا لَمْ يَقْرَأْهُ إِلَّا فِي عَجَلَةٍ لَا يَنْقُدُ الكِتَابَ، بَلْ يَنْقُدُ عَجَلَتَهُ هُوَ.",
+   "ar": "Especially since criticism requires knowledge of what it criticises: whoever criticises a book he read only in haste is not criticising the book but his own haste. (لا سيّما أنّ; بما ينقده; لم يقرأْه إلا في عجلةٍ; ينقدُ عجلتَه هو)",
+   "bytes": 87789
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ar-c2-day29-s07",
+   "en": "كَأَنَّ العَقْلَ النَّاقِدَ سِكِّينٌ، يُشْفِي إِنْ كَانَ فِي يَدِ طَبِيبٍ، وَيَجْرَحُ إِنْ كَانَ فِي يَدِ غَاضِبٍ، وَالسِّكِّينُ نَفْسُهَا لَا تَعْرِفُ الفَرْقَ.",
+   "ar": "It is as if the critical mind were a knife: it heals in a doctor's hand and wounds in an angry man's, and the knife itself knows no difference. (كأنّ; يُشفي ... ويجرحُ; إنْ كان في يدِ; نفسُها لا تعرفُ)",
+   "bytes": 84525
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ar-c2-day29-s08",
+   "en": "وَمَا أَصْعَبَ أَنْ تَنْقُدَ مَا تُحِبُّ، فَالإِنْسَانُ يَرَى فِي مَا يُحِبُّهُ مَا يُرِيدُ، وَلَا يَرَى فِيهِ مَا هُوَ، وَالنَّقْدُ أَنْ تَرَى الثَّانِي وَأَنْتَ تَحْمِلُ الأَوَّلَ.",
+   "ar": "How hard it is to criticise what you love: a person sees in what he loves what he wants and not what it is, and criticism is to see the second while carrying the first. (ما أصعبَ; أنْ تنقدَ; ما يحبُّه ... ما يريده; ما هو; وأنت تحملُ hāl)",
+   "bytes": 101229
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ar-c2-day29-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ هَلْ نَنْقُدُ، فَإِنَّ النَّقْدَ لَا يَتَوَقَّفُ، وَإِنَّمَا كَيْفَ نُبْقِي بَابَ المُرَاجَعَةِ مَفْتُوحًا بَعْدَ أَنْ نَنْقُدَ، فَالحُكْمُ الَّذِي لَا يُرَاجَعُ يَتَحَوَّلُ إِلَى عَقِيدَةٍ صَغِيرَةٍ.",
+   "ar": "The question is not whether we criticise, for criticism does not stop, but how we keep the door of revision open after we criticise: a judgement that is never revised turns into a small creed. (إنّ; ليس هل ... وإنّما كيف; بعد أنْ ننقدَ; الذي لا يُراجعُ passive)",
+   "bytes": 103149
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ar-c2-day29-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الأُمَمَ الَّتِي تُعَلِّمُ أَبْنَاءَهَا كَيْفَ يَسْأَلُونَ أَقْوَى مِنَ الَّتِي تُعَلِّمُهُمْ مَاذَا يُجِيبُونَ، فَالأُولَى تُنْتِجُ عُقُولًا، وَالثَّانِيَةُ تُنْتِجُ أَصْوَاتًا.",
+   "ar": "The truth is that nations which teach their children how to ask are stronger than those which teach them what to answer: the first produce minds, the second produce voices. (الحقيقة أنّ; التي تعلّمُ; كيف يسألون; ماذا يجيبون; تُنتج عقولًا)",
+   "bytes": 101805
+  }
+ ]
+}
