@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 30,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "ar-c2-day30-s01",
+   "en": "لَقَدْ سَأَلَ النَّاسُ فِي كُلِّ زَمَانٍ: مَاذَا نَتْرُكُ بَعْدَنَا؟ وَأَجَابَ كُلٌّ بِحَسَبِ مَا يَخَافُ أَنْ يَضِيعَ مِنْهُ، لَا بِحَسَبِ مَا يَمْلِكُ.",
+   "ar": "People have always asked what we leave behind us, and each answered according to what he feared to lose, not according to what he owned. (لقد + past; بحسبِ ما يخافُ أنْ يضيعَ; لا بحسبِ ما يملكُ)",
+   "bytes": 89325
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "ar-c2-day30-s02",
+   "en": "أَلَا يَلْحَظُ مَنْ يَجْمَعُ المَالَ لِوَرَثَتِهِ أَنَّ مَا يُتْرَكُ لَا يُورَثُ بِالوَرَقِ، وَإِنَّمَا يُورَثُ بِمَا يَكُونُ فِي النَّفْسِ مِنْ أَثَرِهِ؟",
+   "ar": "Does the one who gathers money for his heirs not notice that what is left is not inherited through paper but through the trace it leaves in the soul? (ألا يلحظُ; من يجمعُ; ما يُتركُ passive; لا يُورثُ passive; ما يكونُ في النفسِ)",
+   "bytes": 75309
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "ar-c2-day30-s03",
+   "en": "إِنَّمَا يَبْقَى مِنَ الإِنْسَانِ أَثَرُهُ فِي غَيْرِهِ، فَمَنْ عَلَّمَ إِنْسَانًا فَهُوَ فِي كُلِّ مَنْ تَعَلَّمَ مِنْهُ، وَمَنْ أَصْلَحَ نِظَامًا فَهُوَ فِي كُلِّ يَوْمٍ يَعْمَلُ فِيهِ.",
+   "ar": "What remains of a person is his trace in others: whoever taught one man lives in everyone who learned from him, and whoever mended a system lives in every day that system works. (إنّما; أثرُه في غيره; من علّم; من تعلّم منه; كلِّ يومٍ يعملُ فيه)",
+   "bytes": 92205
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "ar-c2-day30-s04",
+   "en": "رُبَّ إِنْسَانٍ لَمْ يُخَلِّفْ مَالًا وَلَا اِسْمًا وَلَمْ يَخْلُفْهُ أَحَدٌ، ثُمَّ وَجَدَ النَّاسُ بَعْدَ مَوْتِهِ كَلِمَةً كَتَبَهَا فَغَيَّرَتْ شَيْئًا فِيهِمْ.",
+   "ar": "Many a person has left neither money nor name and no one carried his line, then after his death people found a sentence he wrote that changed something in them. (رُبَّ; لم يخلّفْ مالًا ولا اسمًا; لم يخلُفْه أحدٌ; وجدَ الناسُ; كلمةً كتبها)",
+   "bytes": 90861
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "ar-c2-day30-s05",
+   "en": "بَيْدَ أَنَّ الأَثَرَ لَا يُقَاسُ بِحَجْمِهِ، وَإِنَّمَا بِعُمْقِهِ، فَكَلِمَةٌ قَالَهَا مُعَلِّمٌ لِتِلْمِيذٍ وَاحِدٍ قَدْ تَعْمَلُ فِي جِيلٍ كَامِلٍ بَعْدَ خَمْسِينَ سَنَةً.",
+   "ar": "Yet the trace is not measured by its size but by its depth: a word a teacher said to one pupil may work through a whole generation fifty years later. (بيد أنّ; لا يُقاسُ passive; بحجمه ... بعمقه; قَدْ تعملُ)",
+   "bytes": 99309
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "ar-c2-day30-s06",
+   "en": "لَا سِيَّمَا أَنَّ النَّاسَ يَذْكُرُونَ مَنْ كَانَ يُعْطِيهِمْ وَقْتًا لَا مَنْ كَانَ يُعْطِيهِمْ وَعْدًا، وَالوَقْتُ لَا يُسْتَعَادُ بَعْدَ أَنْ يَذْهَبَ، وَالوَعْدُ يُعَادُ فِي كُلِّ وَقْتٍ.",
+   "ar": "Especially since people remember the one who gave them time, not the one who gave them promises: time cannot be recovered after it goes, and a promise can be repeated at any time. (لا سيّما أنّ; كان يعطيهم; لا يُستعادُ passive; بعد أنْ يذهبَ; يُعادُ passive)",
+   "bytes": 97005
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "ar-c2-day30-s07",
+   "en": "كَأَنَّ الإِنْسَانَ يَكْتُبُ سِيرَتَهُ فِي حَيَاةِ غَيْرِهِ دُونَ أَنْ يَدْرِيَ، فَالتِّلْمِيذُ يَحْمِلُ مِنْ مُعَلِّمِهِ مَا لَمْ يَقُلْهُ لَهُ مُعَلِّمُهُ صَرَاحَةً، وَالاِبْنُ يَحْمِلُ مَا لَمْ يَعْرِفْ أَبُوهُ أَنَّهُ نَقَلَهُ إِلَيْهِ.",
+   "ar": "It is as if a person wrote his life into another's without knowing it: the pupil carries from his teacher what the teacher never said to him plainly, and the son carries what his father never knew he passed on. (كأنّ; دون أنْ يدريَ; ما لم يقله له; ما لم يعرفْ أبوه أنّه نقلَه)",
+   "bytes": 114285
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "ar-c2-day30-s08",
+   "en": "وَمَا أَغْفَلَ مَنْ يَشْغَلُ نَفْسَهُ كُلَّ عُمْرِهِ بِمَا سَيُقَالُ عَنْهُ، فَالكَلَامُ يَنْتَهِي فِي مَجْلِسٍ، وَالأَثَرُ يَبْقَى فِي نَفْسٍ، وَالثَّانِي هُوَ الَّذِي يُحْفَظُ.",
+   "ar": "How heedless is the one who spends his whole life on what will be said about him: talk ends in a gathering while the trace stays in a soul, and it is the second that is kept. (ما أغفلَ; من يشغلُ; ما سيُقالُ passive; ما يُحفظُ passive)",
+   "bytes": 91245
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "ar-c2-day30-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ مَاذَا نَأْخُذُ مِنَ الحَيَاةِ، فَإِنَّ كُلًّا مِنَّا يَأْخُذُ ثُمَّ يُغَادِرُ، وَإِنَّمَا مَاذَا نُعْطِيهَا وَنَحْنُ فِي طَرِيقِنَا إِلَى الغِيَابِ.",
+   "ar": "The question is not what we take from life, since each of us takes and then departs, but what we give it while on our way out. (إنّ; ليس ماذا ... وإنّما ماذا; كلًّا منّا; ونحن في طريقِنا hāl)",
+   "bytes": 85869
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "ar-c2-day30-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ أَحْسَنَ مَا يُتْرَكُ لَيْسَ مَا يُذْكَرُ فِي الأَمَاكِنِ، وَإِنَّمَا مَا يُفْعَلُ بِسَبَبِهِ فِي الأَمَاكِنِ الَّتِي لَا نَعْرِفُهَا، وَلَا نَعْلَمُ إِلَّا أَنَّنَا كُنَّا بِسَبَبٍ فِي شَيْءٍ نَرَاهُ اليَوْمَ.",
+   "ar": "The truth is that the best of what we leave is not what is mentioned in places but what is done because of it in places we do not know; and all we know is that we had a reason to be part of something we see today. (الحقيقة أنّ; ما يُذكرُ passive; ما يُفعلُ passive; التي لا نعرفها; كنّا بسببٍ)",
+   "bytes": 114285
+  }
+ ]
+}
