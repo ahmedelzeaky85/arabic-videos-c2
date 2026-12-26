@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ar-c2-day25-s01",
+   "en": "لَقَدْ سَقَطَتْ حَضَارَاتٌ كَبِيرَةٌ وَلَمْ يَسْقُطْ حَجَرٌ مِنْ مَدَائِنِهَا، وَإِنَّمَا سَقَطَ فِيهَا شَيْءٌ لَا يُرَى: ثِقَةُ النَّاسِ أَنَّ الغَدَ أَفْضَلُ مِنَ اليَوْمِ.",
+   "ar": "Great civilisations have fallen without a stone of their cities falling; what fell in them was something unseen: people's confidence that tomorrow is better than today. (لقد + past; لم يسقطْ حجرٌ; ما لا يُرى, the thing unseen; أنّ الغدَ أفضلُ)",
+   "bytes": 87789
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ar-c2-day25-s02",
+   "en": "أَلَا يَسْأَلُ مَنْ يَتَحَدَّثُ عَنْ نِهَايَةِ حَضَارَةٍ: هَلْ نِهَايَتُهَا فِي خَارِجِهَا أَمْ فِيمَا فَعَلَتْهُ بِنَفْسِهَا؟",
+   "ar": "Does the one who speaks of the end of a civilisation ask whether its end comes from outside it or from what it did to itself? (ألا يسألُ; من يتحدّث; هل نهايتُها ... أم; ما فعلتْه بنفسها)",
+   "bytes": 72621
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ar-c2-day25-s03",
+   "en": "إِنَّمَا تَبْدَأُ الاِنْحِطَاطَاتُ حِينَ يَتَوَقَّفُ النَّاسُ عَنْ سُؤَالِ أَنْفُسِهِمْ، وَيَكْتَفُونَ بِمَا قِيلَ لَهُمْ عَنْ أَنْفُسِهِمْ، فَحِينَئِذٍ يَعِيشُونَ عَلَى ذَاكِرَةٍ لَا يَصْنَعُونَهَا.",
+   "ar": "Declines begin when people stop questioning themselves and settle for what they are told about themselves; then they live on a memory they did not make. (إنّما; حين يتوقّفُ; عن سؤالِ; بما قيل لهم passive; فحينئذٍ; لا يصنعونها)",
+   "bytes": 107565
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ar-c2-day25-s04",
+   "en": "رُبَّ أُمَّةٍ ظَنَّتْ أَنَّ قُوَّتَهَا فِي عَدَدِ سُكَّانِهَا، ثُمَّ اِكْتَشَفَتْ أَنَّ العَدَدَ لَا يَصْنَعُ شَيْئًا إِنْ لَمْ يَجِدْ مَنْ يُنَظِّمُهُ وَيُعْطِيهِ سَبَبًا لِلْعَمَلِ.",
+   "ar": "Many a nation has thought its strength lay in the number of its people, then found that number does nothing without someone to organise it and give it a reason to work. (رُبَّ; ظنّتْ أنّ; اكتشفتْ أنّ; من ينظّمُه ويُعطيه)",
+   "bytes": 88941
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ar-c2-day25-s05",
+   "en": "بَيْدَ أَنَّ الحُكْمَ عَلَى حَضَارَةٍ بِالاِنْحِطَاطِ حُكْمٌ مُتَعَجِّلٌ، فَالأُمَمُ تَمُرُّ بِمَرَاحِلَ تُشْبِهُ النَّوْمَ، وَمَنْ رَأَى نَائِمًا لَمْ يَحِقَّ لَهُ أَنْ يَقُولَ إِنَّهُ مَيْتٌ.",
+   "ar": "Yet judging a civilisation to be in decline is a hasty judgement: nations pass through stages that resemble sleep, and whoever sees a sleeper has no right to call him dead. (بيد أنّ; الحكمُ على ... حكمٌ متعجّلٌ; مراحلَ تُشبه; لم يحقَّ له أنْ يقولَ)",
+   "bytes": 101229
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ar-c2-day25-s06",
+   "en": "لَا سِيَّمَا أَنَّ الاِنْحِطَاطَ لَا يُعْلَنُ فِي الأَخْبَارِ، وَإِنَّمَا يُعْرَفُ بِتَفَاصِيلَ صَغِيرَةٍ: كَيْفَ يُعَامَلُ العَامِلُ، وَكَيْفَ يُصْغَى إِلَى الضَّعِيفِ، وَكَيْفَ يُحْفَظُ الحَقُّ.",
+   "ar": "Especially since decline is not announced in the news but recognised in small details: how a worker is treated, how the weak are heard, how a right is kept. (لا سيّما أنّ; لا يُعلنُ passive; يُعرفُ passive; كيف يُعاملُ passive)",
+   "bytes": 97581
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ar-c2-day25-s07",
+   "en": "كَأَنَّ الحَضَارَةَ بِنَاءٌ يَقُومُ عَلَى ثِقَةٍ، وَالثِّقَةُ لَا تُشْتَرَى وَلَا تُفْرَضُ، وَإِنَّمَا تُبْنَى بِأَلْفِ فِعْلٍ صَغِيرٍ صَادِقٍ لَا يَرَاهُ أَحَدٌ.",
+   "ar": "It is as if civilisation were a structure standing on trust, and trust is neither bought nor imposed but built by a thousand small honest acts no one sees. (كأنّ; يقوم على ثقةٍ; لا تُشترى passive; تُفرض passive; بألفِ فعلٍ ... لا يراه أحدٌ)",
+   "bytes": 103341
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ar-c2-day25-s08",
+   "en": "وَمَا أَسْرَعَ أَنْ يَنْهَارَ مَا بُنِيَ فِي قَرْنٍ، وَمَا أَبْطَأَ أَنْ يُبْنَى مَا اِنْهَارَ فِي يَوْمٍ، وَهَذَا هُوَ الدَّرْسُ الَّذِي لَا يَتَعَلَّمُهُ إِلَّا مَنْ رَأَى الاِثْنَيْنِ.",
+   "ar": "How fast what took a century to build can collapse, and how slow it is to rebuild what collapsed in a day; that is the lesson only one who has seen both learns. (ما أسرعَ / ما أبطأَ; ما بُنيَ passive; ما انهارَ; لا يتعلّمه إلا من رأى الاثنين)",
+   "bytes": 93741
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ar-c2-day25-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ مَتَى تَنْهَارُ حَضَارَتُنَا، وَإِنَّمَا مَا الَّذِي نَبْنِيهِ اليَوْمَ وَلَا يَرَاهُ أَحَدٌ، فَالحَضَارَةُ تُبْنَى فِيمَا لَا يُرَى قَبْلَ أَنْ تُرَى فِي الحَجَرِ.",
+   "ar": "The question is not when our civilisation will fall but what we are building today that no one sees, for a civilisation is built in the unseen before it is seen in stone. (إنّ; ليس متى ... وإنّما ما الذي; لا يراه أحدٌ; تُبنى passive; قبل أنْ تُرى passive)",
+   "bytes": 92205
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ar-c2-day25-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الأُمَمَ لَا تَسْقُطُ بِقُوَّةِ غَيْرِهَا وَحْدَهَا، وَإِنَّمَا حِينَ يَكُونُ فِيهَا مَنْ يُفَضِّلُ أَنْ يَرْبَحَ هُوَ عَلَى أَنْ تَبْقَى هِيَ، وَهَذَا مَا يَجِبُ أَنْ نَخَافَ مِنْهُ أَكْثَرَ مِنْ كُلِّ عَدُوٍّ.",
+   "ar": "The truth is that nations do not fall through another's strength alone but when there are among them those who prefer their own gain to the nation's survival, and that is what we must fear more than any enemy. (الحقيقة أنّ; لا تسقطُ بقوّةِ غيرِها وحدَها; حين يكون فيها من يُفضّلُ أنْ يربحَ; ما يجبُ أنْ نخافَ منه)",
+   "bytes": 115821
+  }
+ ]
+}
