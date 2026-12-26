@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ar-c2-day26-s01",
+   "en": "لَقَدْ عَرَفَ الإِنْسَانُ نَفْسَهُ فِي مِرْآةِ الآخَرِ قَبْلَ أَنْ يَعْرِفَهَا فِي دَاخِلِهِ، وَهَذَا يَجْعَلُ رَأْيَ النَّاسِ فِيهِ أَقْوَى مِمَّا يَنْبَغِي.",
+   "ar": "Man came to know himself in the mirror of the other before knowing himself from within, and that makes people's opinion of him stronger than it should be. (لقد + past; قبل أنْ يعرفَها; أقوى مما ينبغي)",
+   "bytes": 78189
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ar-c2-day26-s02",
+   "en": "أَلَا يَلْحَظُ مَنْ يَخْشَى رَأْيَ النَّاسِ أَنَّ النَّاسَ أَنْفُسَهُمْ يَخْشَوْنَ رَأْيَ النَّاسِ، فَلَا أَحَدَ يَنْظُرُ إِلَى أَحَدٍ إِلَّا خَائِفًا؟",
+   "ar": "Does the one who fears people's opinion not notice that people themselves fear people's opinion, so that no one looks at another except in fear? (ألا يلحظُ; من يخشى; أنّ الناسَ أنفسَهم; لا أحدَ ينظرُ ... إلا خائفًا)",
+   "bytes": 74925
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ar-c2-day26-s03",
+   "en": "إِنَّمَا يَصِيرُ الآخَرُ خَصْمًا حِينَ نَجْعَلُهُ مِقْيَاسًا لِقِيمَتِنَا، وَيَصِيرُ مِرْآةً حِينَ نَجْعَلُهُ شَرِيكًا فِي سُؤَالٍ.",
+   "ar": "The other becomes an adversary only when we make him the measure of our worth, and becomes a mirror when we make him a partner in a question. (إنّما; حين نجعلُه; مقياسًا; شريكًا)",
+   "bytes": 81069
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ar-c2-day26-s04",
+   "en": "رُبَّ اِنْسَانٍ قَضَى عُمْرَهُ يُرْضِي النَّاسَ، فَلَمَّا رَضُوا لَمْ يَجِدْ فِيمَا بَقِيَ مِنْ عُمْرِهِ مَا يَفْعَلُهُ بِنَفْسِهِ.",
+   "ar": "Many a person has spent his life pleasing people, and when they were pleased he found nothing left in the rest of his life to do with himself. (رُبَّ; فلمّا رضوا; ما يفعله بنفسه)",
+   "bytes": 62061
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ar-c2-day26-s05",
+   "en": "بَيْدَ أَنَّ الاسْتِغْنَاءَ عَنْ رَأْيِ النَّاسِ لَيْسَ قُوَّةً، وَإِنَّمَا قُوَّةٌ أَنْ تَسْمَعَهُ ثُمَّ تَخْتَارَ، فَمَنْ لَمْ يَسْمَعْ لَمْ يَخْتَرْ بَلْ صَادَفَ.",
+   "ar": "Yet being free of people's opinion is not strength: strength is to hear it and then choose; whoever has not heard has not chosen but stumbled on a path. (بيد أنّ; ليس قوّةً; وإنّما قوّةٌ أنْ تسمعَه; من لم يسمعْ لم يخترْ بل صادفَ)",
+   "bytes": 84141
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ar-c2-day26-s06",
+   "en": "لَا سِيَّمَا أَنَّ الإِنْسَانَ لَا يَرَى نَفْسَهُ كَمَا يَرَاهُ غَيْرُهُ، فَهُوَ يَعْرِفُ نِيَّاتِهِ وَلَا يَرَى فِعْلَهُ، وَالآخَرُ يَرَى فِعْلَهُ وَلَا يَعْرِفُ نِيَّتَهُ.",
+   "ar": "Especially since a person does not see himself as another sees him: he knows his intentions and cannot see his act, while the other sees his act and does not know his intention. (لا سيّما أنّ; كما يراه غيرُه; لا يرى فعلَه)",
+   "bytes": 85869
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ar-c2-day26-s07",
+   "en": "كَأَنَّ كُلًّا مِنَّا يَحْمِلُ صُورَةً عَنْ نَفْسِهِ وَصُورَةً عَنِ الآخَرِ، وَالحَيَاةُ بَيْنَهُمَا فِي مُحَاوَلَةٍ لِلتَّوْفِيقِ بَيْنَ صُورَتَيْنِ لَا تَتَطَابَقَانِ.",
+   "ar": "It is as if each of us carries an image of himself and an image of the other, and life between them is an attempt to reconcile two images that never quite match. (كأنّ; كلًّا منّا; لِلتوفيقِ; لا تتطابقانِ)",
+   "bytes": 88749
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ar-c2-day26-s08",
+   "en": "وَمَا أَصْعَبَ أَنْ تَقُولَ لِإِنْسَانٍ مَا لَا يُرِيدُ سَمَاعَهُ، فَالكَلِمَةُ الصَّادِقَةُ لَا تُقَالُ إِلَّا لِمَنْ يَحْمِلُ مَعَكَ ثِقَلَهَا.",
+   "ar": "How hard it is to tell a person what he does not want to hear: a true word is said only to one who carries its weight with you. (ما أصعبَ; أنْ تقولَ; ما لا يريد سماعَه; لا تُقالُ passive; من يحملُ معك)",
+   "bytes": 78381
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ar-c2-day26-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ هَلْ نُحِبُّ أَنْ يَرَانَا النَّاسُ، فَإِنَّ ذَلِكَ فِي طَبِيعَتِنَا، وَإِنَّمَا مَنْ نَدَعُهُ يَرَانَا، وَبِأَيِّ حَقٍّ نَدَعُهُ.",
+   "ar": "The question is not whether we like people to see us, for that is in our nature, but whom we let see us, and by what right we let him. (إنّ; ليس هل ... وإنّما من ندعُه; بأيّ حقٍّ)",
+   "bytes": 87789
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ar-c2-day26-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ أَشَدَّ النَّاسِ حُرِّيَّةً لَيْسَ مَنْ لَا يَخْشَى النَّاسَ، وَإِنَّمَا مَنْ يَخْشَاهُمْ وَلَا يَجْعَلُ خَوْفَهُ هُوَ الَّذِي يَخْتَارُ لَهُ.",
+   "ar": "The truth is that the freest person is not the one who does not fear people but the one who fears them and does not let his fear choose for him. (الحقيقة أنّ; ليس من لا يخشى; وإنّما من يخشاهم; الذي يختارُ له)",
+   "bytes": 82221
+  }
+ ]
+}
