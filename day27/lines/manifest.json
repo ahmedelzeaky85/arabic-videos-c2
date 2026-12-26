@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ar-c2-day27-s01",
+   "en": "لَقَدْ فَرَّقَ القُدَمَاءُ بَيْنَ السُّلْطَةِ وَالقُوَّةِ، فَالقُوَّةُ تَقْدِرُ أَنْ تُسْقِطَ بَابًا، وَالسُّلْطَةُ تَقْدِرُ أَنْ تَجْعَلَ النَّاسَ يَفْتَحُونَهُ بِأَيْدِيهِمْ.",
+   "ar": "The ancients distinguished authority from force: force can bring a door down, while authority can make people open it with their own hands. (لقد + past; فرّق بين; أنْ تُسقطَ / أنْ تجعلَ + two objects)",
+   "bytes": 90285
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ar-c2-day27-s02",
+   "en": "أَلَا يَسْأَلُ مَنْ يَحْكُمُ بِالقُوَّةِ: مَاذَا سَيَفْعَلُ فِي اليَوْمِ الَّذِي لَا تَكُونُ فِيهِ القُوَّةُ كَافِيَةً؟",
+   "ar": "Does the one who rules by force ask what he will do on the day when force is no longer enough? (ألا يسألُ; من يحكمُ; في اليومِ الذي; لا تكونُ القوّةُ كافيةً)",
+   "bytes": 57261
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ar-c2-day27-s03",
+   "en": "إِنَّمَا تَبْقَى السُّلْطَةُ حِينَ يَرَى النَّاسُ فِيهَا مَصْلَحَةً لَهُمْ، وَلَوْ صَغِيرَةً، وَحِينَ تَنْتَهِي هَذِهِ المَصْلَحَةُ فَلَا القُوَّةُ تَكْفِي وَلَا الخَوْفُ يَدُومُ.",
+   "ar": "Authority lasts only while people see their own interest in it, even a small one, and when that interest ends neither force suffices nor fear lasts. (إنّما; حين يرى; لَوْ صَغِيرَةً; ولا ... ولا)",
+   "bytes": 90861
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ar-c2-day27-s04",
+   "en": "رُبَّ حَاكِمٍ قَوِيٍّ سَقَطَ فِي يَوْمٍ لِأَنَّهُ لَمْ يَتْرُكْ لِلنَّاسِ سَبَبًا لِحَمْلِهِ، وَرُبَّ ضَعِيفٍ بَقِيَ لِأَنَّهُ تَرَكَ لَهُمْ مَا يَدَافِعُونَ عَنْهُ.",
+   "ar": "Many a strong ruler has fallen in a day because he left the people no reason to carry him, and many a weak one has lasted because he left them something to defend. (رُبَّ twice; لِحملِه; ما يدافعون عنه)",
+   "bytes": 84525
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ar-c2-day27-s05",
+   "en": "بَيْدَ أَنَّ الشَّرْعِيَّةَ لَا تُشْتَرَى بِالخِدْمَاتِ، وَإِنَّمَا تُبْنَى بِالعَدْلِ، فَمَنْ قَدَّمَ لِلنَّاسِ كُلَّ شَيْءٍ إِلَّا العَدْلَ فَقَدْ قَدَّمَ لَهُمْ كُلَّ شَيْءٍ لَا يَكْفِي.",
+   "ar": "Yet legitimacy is not bought with services but built on justice: whoever gives people everything except justice has given them everything that is not enough. (بيد أنّ; لا تُشترى passive; تُبنى passive; من قدّم ... إلا العدلَ; ما لا يكفي)",
+   "bytes": 100461
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ar-c2-day27-s06",
+   "en": "لَا سِيَّمَا أَنَّ القُوَّةَ تَحْتَاجُ إِلَى سَبَبٍ كُلَّ يَوْمٍ، وَالشَّرْعِيَّةَ تَحْتَاجُ إِلَى سَبَبٍ مَرَّةً وَاحِدَةً، وَالثَّانِي أَبْقَى وَإِنْ كَانَ أَبْطَأَ.",
+   "ar": "Especially since force needs a reason every day while legitimacy needs one once, and the second lasts longer even if it is slower. (لا سيّما أنّ; يحتاج إلى; مرّةً واحدةً; أبْقَى ... أبطأَ, two elatives)",
+   "bytes": 84141
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ar-c2-day27-s07",
+   "en": "كَأَنَّ الحَاكِمَ يَبْنِي بَيْتًا عَلَى أَرْضٍ لَا يَمْلِكُهَا، فَكُلَّمَا اِشْتَدَّتِ العَاصِفَةُ ظَهَرَ أَنَّ الجُدْرَانَ لَيْسَتْ لَهُ.",
+   "ar": "It is as if a ruler were building a house on land he does not own: the harder the storm blows, the clearer it becomes that the walls are not his. (كأنّ; أرضٍ لا يملكها; كلّما اشتدّتِ العاصفةُ; ليست له)",
+   "bytes": 68589
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ar-c2-day27-s08",
+   "en": "وَمَا أَخْطَرَ أَنْ يَظُنَّ الحَاكِمُ أَنَّ سُكُوتَ النَّاسِ رِضًا، فَالصَّمْتُ فِي السِّيَاسَةِ لَا يَعْنِي الغِيَابَ، وَإِنَّمَا يَعْنِي أَنَّ الحَدِيثَ لَمْ يَجِدْ مَكَانًا بَعْدُ.",
+   "ar": "How dangerous it is for a ruler to take people's silence for consent: silence in politics does not mean absence, it means the speaking has not yet found a place. (ما أخطرَ; أنْ يظنّ; رضًا; لا يعني ... وإنّما يعني; لم يجدْ مكانًا بعدُ)",
+   "bytes": 84141
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ar-c2-day27-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ كَيْفَ نَحْفَظُ السُّلْطَةَ، وَإِنَّمَا كَيْفَ نَجْعَلُهَا مُسْتَحِقَّةً يَوْمًا بَعْدَ يَوْمٍ، فَالمُلْكُ الَّذِي يُحْفَظُ بِالقُوَّةِ يُفْقَدُ بِالقُوَّةِ.",
+   "ar": "The question is not how we keep authority but how we make it deserved day after day: a rule kept by force is lost by force. (إنّ; ليس كيف ... وإنّما كيف; مُستحقّةً; الذي يُحفظُ passive; يُفقدُ passive)",
+   "bytes": 92781
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ar-c2-day27-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ النَّاسَ لَا يَنْسَوْنَ مَنْ حَكَمَهُمْ بِالعَدْلِ وَإِنْ قَصُرَ عُمْرُهُ، وَلَا يَذْكُرُونَ مَنْ حَكَمَهُمْ بِالقُوَّةِ وَإِنْ طَالَ، فَالعُمْرُ لَيْسَ مِقْيَاسًا لِلذِّكْرِ.",
+   "ar": "The truth is that people do not forget the one who ruled them justly even if his rule was short, and do not remember the one who ruled by force even if it was long: length is not the measure of memory. (الحقيقة أنّ; من حكمهم بالعدلِ; وإنْ قَصُرَ; ولا يذكرون; ليس مقياسًا)",
+   "bytes": 102381
+  }
+ ]
+}
