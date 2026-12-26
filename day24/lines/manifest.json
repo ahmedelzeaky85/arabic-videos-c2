@@ -1,0 +1,88 @@
+{
+ "level": "c2",
+ "day": 24,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ar-c2-day24-s01",
+   "en": "لَقَدْ ظَنَّ كَثِيرُونَ أَنَّ الفَقْرَ عَيْبٌ فِي صَاحِبِهِ، وَالحَقِيقَةُ أَنَّهُ عَيْبٌ فِي نِظَامٍ لَا يَجِدُ فِيهِ القَادِرُ عَلَى العَمَلِ عَمَلًا.",
+   "ar": "Many have thought poverty a fault in the poor man, when the truth is that it is a fault in a system where the able find no work. (لقد + past; عيبٌ في صاحبه; نظامٍ لا يجد فيه القادرُ على العملِ عملًا)",
+   "bytes": 82989
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ar-c2-day24-s02",
+   "en": "أَلَا يَعْلَمُ مَنْ يَتَصَدَّقُ عَلَى فَقِيرٍ أَنَّ أَكْرَمَ مَا يُعْطِيهِ لَهُ أَنْ يَحْمِيَ كَرَامَتَهُ وَهُوَ يُعْطِيهِ؟",
+   "ar": "Does the one who gives charity to a poor man not know that the most generous thing he can give him is to protect his dignity while giving? (ألا يعلمُ; من يتصدّق; ما يُعطيه له; وهو يُعطيه hāl)",
+   "bytes": 68205
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ar-c2-day24-s03",
+   "en": "إِنَّمَا يَشْعُرُ الفَقِيرُ بِفَقْرِهِ حِينَ يُقَارَنُ بِغَيْرِهِ فِي مَجْلِسٍ لَا يَجِدُ فِيهِ مَا يَقُولُ، لَا حِينَ يَجُوعُ وَحْدَهُ فِي بَيْتِهِ.",
+   "ar": "The poor man feels his poverty when he is compared with another in a gathering where he finds nothing to say, not when he is hungry alone in his house. (إنّما; حين يُقارنُ passive; لا يجد فيه ما يقولُ; حين يجوعُ وحدَه)",
+   "bytes": 76269
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ar-c2-day24-s04",
+   "en": "رُبَّ فَقِيرٍ أَعَزُّ نَفْسًا مِنْ غَنِيٍّ، وَرُبَّ غَنِيٍّ يَشْتَرِي بِمَالِهِ مَا لَا يَشْتَرِيهِ الفَقِيرُ لِأَنَّهُ لَا يَبِيعُ نَفْسَهُ.",
+   "ar": "Many a poor man is prouder than a rich one, and many a rich man buys with his money what the poor man does not buy because he does not sell himself. (رُبَّ twice; أعزُّ نفسًا, elative with تمييز; ما لا يشتريه; لأنه لا يبيعُ نفسَه)",
+   "bytes": 72429
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ar-c2-day24-s05",
+   "en": "بَيْدَ أَنَّ الكَرَامَةَ لَا تُطْعِمُ جَائِعًا، وَمَنْ قَالَ لِلْفَقِيرِ إِنَّ الفَقْرَ لَيْسَ عَيْبًا وَلَمْ يُطْعِمْهُ فَقَدْ قَالَ لَهُ نِصْفَ الحَقِيقَةِ وَأَغْلَقَ البَابَ.",
+   "ar": "Yet dignity does not feed a hungry man: whoever tells the poor that poverty is no shame and does not feed him has told him half the truth and shut the door. (بيد أنّ; لا تُطعمُ; من قال ... ولم يُطعمْه; نِصفَ الحقيقةِ)",
+   "bytes": 90861
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ar-c2-day24-s06",
+   "en": "لَا سِيَّمَا أَنَّ الفَقْرَ الَّذِي يَرَاهُ النَّاسُ أَهْوَنُ مِنَ الفَقْرِ الَّذِي يَخْفِيهِ صَاحِبُهُ، فَمَنْ يُخْفِي فَقْرَهُ يَحْمِلُ عَنْهُ ثِقَلًا وَعَنْ حَيَائِهِ ثِقَلًا آخَرَ.",
+   "ar": "Especially since the poverty people see is lighter than the poverty its owner hides: whoever hides his poverty carries a weight for it and another for his shame. (لا سيّما أنّ; الذي يراه الناسُ; الذي يخفيه صاحبُه; ثِقَلًا ... ثِقَلًا آخرَ)",
+   "bytes": 92589
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ar-c2-day24-s07",
+   "en": "كَأَنَّ المَالَ لُغَةٌ يَتَكَلَّمُهَا النَّاسُ فِي المَجَالِسِ، وَمَنْ لَا يَعْرِفُهَا يَجْلِسُ صَامِتًا وَيَظُنُّ الجَمِيعُ أَنَّهُ لَا يَمْلِكُ رَأْيًا.",
+   "ar": "It is as if money were a language spoken in gatherings: whoever does not know it sits silent and everyone assumes he has no opinion. (كأنّ; يتكلّمها الناسُ; من لا يعرفها; يجلس صامتًا; لا يملك رأيًا)",
+   "bytes": 82029
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ar-c2-day24-s08",
+   "en": "وَمَا أَغْفَلَ مَنْ يَقِيسُ نَجَاحَ بَلَدٍ بِمَا فِيهِ مِنْ أَبْرَاجٍ، وَلَا يَسْأَلُ كَمْ فَقِيرًا فِيهِ يَنَامُ وَهُوَ يَعْمَلُ، وَكَمْ غَنِيًّا يَنَامُ وَهُوَ لَا يَعْمَلُ.",
+   "ar": "How heedless is the one who measures a country's success by its towers and never asks how many poor work and still cannot sleep easy, or how many rich sleep without working. (ما أغفلَ; من يقيس; بما فيه; كم الخبرية; وهو يعملُ hāl)",
+   "bytes": 89325
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ar-c2-day24-s09",
+   "en": "إِنَّ السُّؤَالَ لَيْسَ كَيْفَ نُعْطِي الفُقَرَاءَ، وَإِنَّمَا كَيْفَ نَجْعَلُ العَمَلَ مُتَاحًا بِحَيْثُ لَا يَحْتَاجُ أَحَدٌ إِلَى أَنْ يَمُدَّ يَدَهُ، فَالعَمَلُ أَكْرَمُ مِنَ العَطَاءِ.",
+   "ar": "The question is not how we give to the poor but how we make work available so that no one needs to hold out his hand: work is more honourable than a gift. (إنّ; ليس كيف ... وإنّما كيف; بحيث لا يحتاجُ; أنْ يمدَّ يدَه; أكرمُ من)",
+   "bytes": 99309
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ar-c2-day24-s10",
+   "en": "وَالحَقِيقَةُ أَنَّ الفَقْرَ لَا يُذِلُّ صَاحِبَهُ، وَإِنَّمَا يُذِلُّهُ أَنْ يُعَامَلَ كَأَنَّهُ لَا يَعْرِفُ شَيْئًا لِأَنَّهُ لَا يَمْلِكُ شَيْئًا، وَهَذَا هُوَ الفَرْقُ بَيْنَ العَوَزِ وَالاِحْتِقَارِ.",
+   "ar": "The truth is that poverty does not humble its owner; what humbles him is being treated as one who knows nothing because he owns nothing, and that is the difference between want and contempt. (الحقيقة أنّ; لا يُذلّ ... وإنّما يُذلّه أنْ يُعامَلَ, passive; كأنّه لا يعرفُ; الفرقُ بين العوزِ والاحتقارِ)",
+   "bytes": 116589
+  }
+ ]
+}
